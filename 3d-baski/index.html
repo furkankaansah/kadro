@@ -330,7 +330,7 @@ const take=async f=>{if(!f)return;seq++;try{if(!/\.stl$/i.test(f.name))throw Err
 $('stl').onchange=e=>{take(e.target.files[0]);e.target.value=''};
 const dz=$('drop');for(const n of['dragenter','dragover'])dz.addEventListener(n,e=>{e.preventDefault();dz.classList.add('over')});for(const n of['dragleave','drop'])dz.addEventListener(n,e=>{e.preventDefault();dz.classList.remove('over')});dz.addEventListener('drop',e=>take(e.dataTransfer.files[0]));
 openPart=async(id,go)=>{const x=ISLER.find(q=>q[0]===id),n=++seq;if(go)$('fiyat').scrollIntoView();
-  try{const q=await fetch(`stl/${id}.stl`);if(!q.ok)throw 0;const b=await q.arrayBuffer();if(n!==seq)return;const mi=MALZEME.findIndex(m=>x[3].startsWith(m[0]));$('mt'+mi).checked=true;load(parse(b),x[1])}catch{if(n===seq){$('fname').textContent='Örnek model açılamadı';$('fdim').textContent='Kendi STL dosyanı seçerek devam edebilirsin.'}}};
+  try{const q=await fetch(`model/${id}.json`);if(!q.ok)throw 0;const b=Uint8Array.from(atob((await q.json())[0].stl),c=>c.charCodeAt(0)).buffer;if(n!==seq)return;const mi=MALZEME.findIndex(m=>x[3].startsWith(m[0]));$('mt'+mi).checked=true;load(parse(b),x[1])}catch{if(n===seq){$('fname').textContent='Örnek model açılamadı';$('fdim').textContent='Kendi STL dosyanı seçerek devam edebilirsin.'}}};
 $('use').onclick=()=>{if(!cur)return;const t=$('is'),v=t.value.split('\n').filter(l=>!l.startsWith('Parça: ')).join('\n').trim();t.value=(v?v+'\n':'')+'Parça: '+cur.txt;t.dispatchEvent(new Event('input',{bubbles:true}))};
 calc();openPart('braket');
 }catch(e){if(e)console.error(e);$('fname').textContent='Hesaplayıcı bu tarayıcıda çalışmıyor';$('fdim').textContent='Aşağıdaki formla mesaj hazırlayıp dosyanı gönderebilirsin.'}
