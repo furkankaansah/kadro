@@ -2,7 +2,7 @@
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Katman 3D tasarım ve baskı</title>
-<meta name="claude:search" content="Türkçe 3D tasarım ve 3D baskı firması sitesi, iki bölümlü. Endüstriyel bölümde sökülüp birleşen redüktör, mekanik parça örnekleri ve STL fiyat hesaplayıcı var. Hediyelik bölümünde ziyaretçi isimli anahtarlığını canlı tasarlar, figürleri dokunarak boyar, biblo ve hediyelere bakar, sipariş mesajı hazırlar. 3D printing shop site with name keychain designer, figurine painter and STL quote tool.">
+<meta name="claude:search" content="Türkçe 3D tasarım ve 3D baskı firması sitesi, iki bölümlü. Endüstriyel bölümde sökülüp birleşen redüktör, mekanik parça örnekleri ve STL fiyat hesaplayıcı var. Hediyelik bölümünde ziyaretçi isimli anahtarlığını canlı tasarlar, figürleri dokunarak boyar, biblo ve hediyelere bakar, ürünleri sepete ekleyip sipariş formunu doldurur ve WhatsApp mesajı olarak gönderir. 3D printing shop site with cart and order page, name keychain designer, figurine painter and STL quote tool.">
 <meta name="description" content="Endüstriyel 3D tasarım ve baskı, isimli anahtarlık, biblo ve boyanabilir figür. Tersine mühendislik, 3D baskı ve küçük seri üretim. STL dosyanı yükle, tahmini fiyatı hemen gör.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Barlow:wght@400;500;600&family=Baloo+2:wght@600;700&display=swap">
 <style>
@@ -139,14 +139,41 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
 .tiny{font-size:14px;color:var(--soft)}.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 40px;margin:34px 0}.why h3{font-size:24px;color:#ffd45e}.why p{margin-top:6px;color:var(--soft)}
 @media(max-width:860px){.paint{grid-template-columns:minmax(0,1fr)}#pview{min-height:440px}.why{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:520px){.why{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(3,minmax(0,1fr))}#pview{min-height:380px}}
 @media(prefers-reduced-motion:reduce){#shop img{transition:none}}
+/* === yasal === */
+#sip{padding-top:28px}#yas{padding-top:28px}
+#yas article{max-width:760px;padding:34px 0;border-top:1px solid var(--line);scroll-margin-top:12px}#yas .toc{display:flex;flex-wrap:wrap;gap:6px 22px;margin:18px 0 34px}#yas .toc a{color:inherit;min-height:44px;display:inline-flex;align-items:center;font-weight:600;text-underline-offset:4px}
+.lg{font:400 17px/1.6 Barlow,sans-serif;overflow-wrap:anywhere}.lg h3{font-size:20px;margin:24px 0 6px}.lg p,.lg ul,.lg ol{margin:0 0 12px;max-width:none}.lg ul,.lg ol{padding-left:22px}.lg table{width:100%;border-collapse:collapse;margin:0 0 14px}.lg td{padding:8px 12px 8px 0;border-top:1px solid var(--line);vertical-align:top}.lg td:last-child{padding-right:0}.lg td:first-child{font-weight:600}
+@media(max-width:600px){.lg tr{display:block;border-top:1px solid var(--line);padding:9px 0}.lg td{display:block;border:0;padding:0}.lg td:empty{display:none}}
+.eks{background:#ffe08a;color:#3a2600;border-radius:4px;padding:1px 7px;font-weight:600}
+#taslak{background:#ffe08a;color:#3a2600;padding:12px var(--g);font:500 16px/1.45 Barlow,sans-serif}
+#kontrol{display:grid;gap:22px;max-width:820px}#kontrol .box{max-height:460px;overflow:auto;border:1.5px solid currentColor;border-radius:14px;padding:6px 22px 16px}body[data-v=end] #kontrol .box{border-radius:6px}#kontrol label.ck{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45;cursor:pointer;padding:6px 0}#kontrol .ck input{width:24px;height:24px;margin:0;flex:none;accent-color:var(--red)}#kontrol .ck a{color:inherit}
+footer .il{display:grid;gap:4px;width:100%;line-height:1.5}footer .il b{font-size:18px}footer nav{display:flex;flex-wrap:wrap;gap:2px 22px;width:100%}footer nav a{color:inherit;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+/* === sepet ve sipariş === */
+#cartb{gap:8px}#cartb b{min-width:24px;height:24px;border-radius:99px;background:#fff;color:var(--red);font:700 14px/24px Barlow,sans-serif;text-align:center;padding:0 6px}
+#shop .add{display:inline-block;margin-top:8px;padding:7px 16px;border-radius:99px;background:var(--red);color:#fff;font-weight:600;font-size:15px}#shop button:hover .add{background:#a5143a}
+#dlg{border:0;padding:0;border-radius:26px;width:min(880px,calc(100vw - 28px));max-height:calc(100dvh - 28px);background:#fff;color:#3b1030;color-scheme:light;--ink:#3b1030;--k:#3b1030;--soft:#6d4560;--line:#ecd3dc;overflow:auto}#dlg::backdrop{background:#2a0a20a6}
+#dlg form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0}#dlg .ph{width:100%;height:100%;object-fit:cover;min-height:100%}#dlg .bd{padding:26px;display:grid;gap:16px;align-content:start}#dlg h2{font-size:30px;padding-right:44px}
+#dlg .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;border-radius:50%;background:#f6e3ea;color:inherit;font:600 24px/1 Barlow,sans-serif;cursor:pointer}#dlg .fld input{font-size:18px;min-height:50px}
+@media(max-width:700px){#dlg form{grid-template-columns:minmax(0,1fr)}#dlg .ph{height:210px;min-height:0}#dlg .bd{padding:20px}}
+.qty{display:inline-flex;align-items:center;border:2px solid currentColor;border-radius:99px;width:max-content}.qty button{width:44px;height:44px;border:0;background:none;color:inherit;font:600 22px/1 Barlow,sans-serif;cursor:pointer}.qty button:disabled{opacity:.35;cursor:default}.qty output{min-width:34px;text-align:center;font-weight:700;font-variant-numeric:tabular-nums}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:9;background:#1a1c1d;color:#fff;border-radius:99px;padding:8px 10px 8px 22px;display:flex;gap:16px;align-items:center;font-weight:600;max-width:calc(100vw - 24px);box-shadow:0 8px 30px #0005}#toast a{background:#fff;color:#1a1c1d;border-radius:99px;padding:9px 18px;text-decoration:none;white-space:nowrap}
+.ord{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:28px}#sepet{padding-top:40px}#sepet h2{font-size:26px;margin-bottom:16px}#sepet section+section{margin-top:44px}
+.it{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:6px 18px;padding:18px 0;border-top:1px solid var(--line);align-items:start}.it img{width:96px;height:96px;object-fit:cover;border-radius:14px}.it b{font-size:18px;line-height:1.25}.it p{font-size:15px;color:var(--soft);line-height:1.4;overflow-wrap:anywhere}.it .ln{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:10px}.it .rm{border:0;background:none;color:inherit;font:600 15px Barlow,sans-serif;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer}.it strong{font-size:19px;font-variant-numeric:tabular-nums;white-space:nowrap}
+#of{grid-template-columns:repeat(2,minmax(0,1fr))}#of fieldset{grid-column:1/-1}#of label.ck{display:flex;gap:12px;align-items:center;min-height:44px;cursor:pointer}#of .ck input{width:22px;height:22px;min-height:0;accent-color:var(--red);margin:0;flex:none}#of input[aria-invalid=true],#of textarea[aria-invalid=true]{border:2px solid #d22}
+#of textarea{min-height:90px}.err{color:light-dark(#b3131f,#ff9a9a);font-size:14px;font-weight:600}
+.sum{position:sticky;top:20px;background:var(--box);border-radius:22px;padding:26px;display:grid;gap:12px;--box:light-dark(#fff0f3,#3d1a34)}body[data-v=end] .sum{--box:light-dark(#efeeea,#26292b);border-radius:6px}.sum div.l{display:flex;justify-content:space-between;gap:16px;font-variant-numeric:tabular-nums}.sum .tot{border-top:2px solid currentColor;padding-top:14px;font-size:24px;font-weight:700}.sum .btn{width:100%}.sum small{font-size:14px;color:var(--soft);line-height:1.45}
+.free{height:10px;border-radius:9px;background:#0002;overflow:hidden}.free i{display:block;height:100%;background:var(--red);border-radius:9px}
+.empty{padding:40px 0;display:grid;gap:18px;justify-items:start}.done pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 Barlow,sans-serif;background:light-dark(#fff0f3,#3d1a34);border-radius:16px;padding:20px;margin:0}body[data-v=end] .done pre{background:light-dark(#efeeea,#26292b);border-radius:6px}.done{display:grid;gap:18px;max-width:760px}
+@media(max-width:860px){.ord{grid-template-columns:minmax(0,1fr)}.sum{position:static}}
+@media(max-width:480px){#of{grid-template-columns:minmax(0,1fr)}.it{grid-template-columns:72px minmax(0,1fr) auto;gap:6px 12px}.it img{width:72px;height:72px}}
 </style></head><body data-v="end">
 
 <header id="hd">
   <a class="logo" href="#top" id="top"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 26 8 14 14 2 8Z" fill="#d23a14"/><path d="M2 14l12 6 12-6M2 20l12 6 12-6" fill="none" stroke="#1a1c1d" stroke-width="2.6"/></svg>Katman</a>
   <div class="sw2" role="navigation" aria-label="Bölüm"><a href="#endustriyel" data-t="end" aria-current="page">Endüstriyel</a><a href="#hediyelik" data-t="hed">Hediyelik</a></div>
-  <nav aria-label="Sayfa menüsü" id="ne"><a href="#isler">Örnekler</a><a href="#hizmetler">Hizmetler</a><a href="#fiyat">Fiyat hesapla</a></nav>
-  <nav aria-label="Sayfa menüsü" id="nh" hidden><a href="#tasarla">Anahtarlık tasarla</a><a href="#figurler">Ürünler</a><a href="#boya">Figür boya</a></nav>
-  <a class="btn" href="#teklif">Teklif al</a>
+  <nav aria-label="Sayfa menüsü" id="ne"><a href="#isler">Örnekler</a><a href="#hizmetler">Hizmetler</a><a href="#fiyat">Fiyat hesapla</a><a href="#teklif">Teklif al</a></nav>
+  <nav aria-label="Sayfa menüsü" id="nh" hidden><a href="#tasarla">Anahtarlık tasarla</a><a href="#figurler">Ürünler</a><a href="#boya">Figür boya</a><a href="#teklif">Özel istek</a></nav>
+  <a class="btn" href="#sepet" id="cartb">Sepet <b id="cartn">0</b></a>
 </header>
 <div id="end">
 <div class="studio" id="endustriyel">
@@ -204,7 +231,7 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
         <label class="rng" for="qty"><span>Adet <b id="qtyv"></b></span><input type="range" id="qty" min="1" max="100" value="1"></label>
       </div>
       <div class="out" aria-live="polite"><div id="price"></div><div id="pd"></div><div id="warn"></div>
-        <a class="btn" href="#teklif" id="use">Bu parça için teklif al</a>
+        <button type="button" class="btn" id="use">Sepete ekle</button>
         <small>Tahmindir, örnek tarifeyle hesaplanır. Kesin fiyat dosya incelendikten sonra verilir.</small></div>
     </div>
   </div>
@@ -251,7 +278,7 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
       <div class="pair"><fieldset class="sw" id="kc1"><legend>Zemin rengi</legend></fieldset><fieldset class="sw" id="kc2"><legend>Yazı rengi</legend></fieldset></div>
       <div class="pair"><label class="rng" for="kboy"><span>Boy <b id="kboyv"></b></span><input type="range" id="kboy" min="40" max="90" step="5" value="65"></label>
       <label class="rng" for="kqty"><span>Adet <b id="kqtyv"></b></span><input type="range" id="kqty" min="1" max="100" value="1"></label></div>
-      <div class="buy"><div aria-live="polite"><b id="kprice"></b><span id="kinfo"></span></div><a class="btn" href="#teklif" id="kuse">Bunu istiyorum</a></div>
+      <div class="buy"><div aria-live="polite"><b id="kprice"></b><span id="kinfo"></span></div><button type="button" class="btn" id="kuse">Sepete ekle</button></div>
     </div>
     <div id="kview"></div>
   </div>
@@ -272,8 +299,8 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
       <div class="acts"><button class="btn alt" id="pundo">Geri al</button><button class="btn alt" id="pclear">Boyasız yap</button><button class="btn alt" id="pfull">Örnek renkler</button></div>
       <details><summary>Bölge listesinden boya</summary><div id="preg"></div></details>
       <fieldset class="seg col" id="pkind"><legend>Nasıl gelsin?</legend></fieldset>
-      <div class="buy"><div aria-live="polite"><b id="pprice"></b><span id="pinfo"></span></div><a class="btn" href="#teklif" id="puse">Bu figürü istiyorum</a></div>
-      <p class="tiny">Küçük parça içerir, 3 yaş altı çocuklara uygun değildir.</p>
+      <div class="buy"><div aria-live="polite"><b id="pprice"></b><span id="pinfo"></span></div><button type="button" class="btn" id="puse">Sepete ekle</button></div>
+      <p class="tiny">Dekoratif biblodur, oyuncak değildir. 14 yaş ve üzeri içindir. Küçük parça içerir.</p>
     </div>
   </div>
 </section>
@@ -281,7 +308,7 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
 <section class="band plum">
   <h2>Kime, ne için?</h2>
   <div class="why">
-    <div><h3>Doğum günü</h3><p>İsimli anahtarlık, sevdiği hayvanın biblosu ya da birlikte boyanacak bir set.</p></div>
+    <div><h3>Doğum günü</h3><p>İsimli anahtarlık, sevdiği hayvanın biblosu ya da kendi boyayacağı bir set.</p></div>
     <div><h3>Sevgili ve yıl dönümü</h3><p>İsimleriniz ve tarihinizle kalp plaket, ay gece lambası.</p></div>
     <div><h3>Söz, nişan, düğün</h3><p>Davetliler için isimli ve tarihli toplu hediyelik. Adet arttıkça birim fiyat düşer.</p></div>
     <div><h3>Evcil dostun için</h3><p>Pati, kemik ya da kalp künye. Fotoğrafından ona benzeyen bir biblo da çizebiliriz.</p></div>
@@ -290,7 +317,50 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
   </div>
   <p class="tiny">Fiyatlar örnektir. Telifli çizgi film ve oyun karakterlerini lisanssız basmıyoruz.</p>
 </section>
+<dialog id="dlg" aria-labelledby="dt"><form id="df" novalidate></form></dialog>
 </main>
+
+<main id="sip" class="band" hidden>
+<div id="sepet">
+  <h1 id="sh">Siparişin</h1>
+  <div id="sbos" class="empty"><p class="lead">Sepetin boş. Bir hediye seç, anahtarlık tasarla ya da parçanın fiyatını hesaplayıp buraya ekle.</p><div class="acts"><a class="btn" href="#figurler">Hediyelere bak</a><a class="btn alt" href="#fiyat">Parça fiyatı hesapla</a></div></div>
+  <div class="ord" id="sdolu">
+    <div>
+      <section aria-label="Ürünler"><h2>Ürünler</h2><div id="items"></div></section>
+      <section aria-label="Teslimat bilgileri"><h2>Teslimat bilgileri</h2>
+      <form id="of" novalidate>
+        <label for="oad">Ad soyad<input id="oad" autocomplete="name" required></label>
+        <label for="otel">Cep telefonu<input id="otel" type="tel" inputmode="tel" autocomplete="tel" placeholder="05xx xxx xx xx" required></label>
+        <fieldset class="seg" id="otes"><legend>Teslimat</legend></fieldset>
+        <label for="oil" class="kg">İl<input id="oil" autocomplete="address-level1" required></label>
+        <label for="oilce" class="kg">İlçe<input id="oilce" autocomplete="address-level2" required></label>
+        <label for="oadr" class="w kg">Açık adres<textarea id="oadr" autocomplete="street-address" required></textarea></label>
+        <fieldset class="seg" id="oode"><legend>Ödeme</legend></fieldset>
+        <label class="ck w" for="opk"><input type="checkbox" id="opk"><span id="opkt"></span></label>
+        <label for="onot" class="w">Sipariş notu (isteğe bağlı)<textarea id="onot" placeholder="Örnek: 14 Şubat’tan önce gelmeli, hediye notu yazılsın"></textarea></label>
+      </form></section>
+    </div>
+    <aside class="sum" aria-label="Sipariş özeti"><h2 style="margin:0">Özet</h2><div id="sums" style="display:grid;gap:12px" aria-live="polite"></div>
+      <button class="btn" form="of" id="ogo">Son kontrole geç</button><div class="err" id="oerr" role="alert"></div><small id="osm"></small></aside>
+  </div>
+  <div id="kontrol" hidden>
+    <div class="lg" id="kozet"></div>
+    <div><h2>Ön bilgilendirme formu</h2><div class="box lg" id="kon" tabindex="0" role="region" aria-label="Ön bilgilendirme formu"></div></div>
+    <div><h2>Mesafeli satış sözleşmesi</h2><div class="box lg" id="ksoz" tabindex="0" role="region" aria-label="Mesafeli satış sözleşmesi"></div></div>
+    <p class="lg">Kişisel verilerinin nasıl kullanıldığını <a href="#kvkk" style="color:inherit">KVKK aydınlatma metninde</a> okuyabilirsin.</p>
+    <div><label class="ck" for="k1"><input type="checkbox" id="k1"><span>Ön bilgilendirme formunu okudum, bilgi edindim.</span></label><label class="ck" for="k2"><input type="checkbox" id="k2"><span>Mesafeli satış sözleşmesini okudum, kabul ediyorum.</span></label><label class="ck" for="k3" id="k3l"><input type="checkbox" id="k3"><span>Kişiye özel hazırlanan ürünlerde cayma hakkım olmadığını biliyorum.</span></label></div>
+    <p class="lg"><b>Siparişi onayladığında ödeme yükümlülüğü altına girersin.</b></p>
+    <div class="acts"><button class="btn" id="kok">Ödeme yükümlülüğüyle onayla</button><button class="btn alt" id="kgeri">Geri dön, düzelt</button></div><div class="err" id="kerr" role="alert"></div>
+  </div>
+  <div class="done" id="sson" hidden><p class="lead" id="sno"></p><pre id="smsg"></pre><div class="acts"><a class="btn" id="swa" target="_blank" rel="noopener">WhatsApp’tan gönder</a><button class="btn alt" id="scp">Mesajı kopyala</button><button class="btn alt" id="sbel">Sözleşmeyi kopyala</button></div><p id="scm" role="status"></p><div class="acts"><button class="btn alt" id="sgeri">Siparişi düzenle</button><button class="btn alt" id="syeni">Sepeti boşalt, yeni sipariş</button></div></div>
+</div>
+</main>
+<main id="yas" class="band" hidden>
+  <h1 id="yasal">Yasal bilgiler</h1>
+  <nav class="toc" aria-label="Yasal metinler"><a href="#iletisim">Satıcı ve iletişim</a><a href="#iade">Teslimat, iade ve cayma</a><a href="#sozlesme">Mesafeli satış sözleşmesi</a><a href="#kvkk">KVKK aydınlatma</a><a href="#cerez">Çerezler</a><a href="#urunguvenligi">Ürün güvenliği</a></nav>
+  <article class="lg" id="iletisim"></article><article class="lg" id="iade"></article><article class="lg" id="sozlesme"></article><article class="lg" id="kvkk"></article><article class="lg" id="cerez"></article><article class="lg" id="urunguvenligi"></article>
+</main>
+<div id="toast" role="status" hidden><span id="tt"></span><a href="#sepet">Sepete git</a></div>
 
 <section class="band studio two" id="teklif">
   <div class="info"><h2 id="th">Projeni anlat</h2><p>Formu doldur, mesajın hazırlansın. WhatsApp’tan gönderirken dosyanı ya da fotoğrafını da ekleyebilirsin.</p><p>Telefon: <a id="tel"></a><br>E-posta: <a id="mail"></a></p></div>
@@ -302,7 +372,8 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
     <div class="w" id="sent" role="status"></div>
   </form>
 </section>
-<footer><span class="logo">Katman</span><span>Endüstriyel tasarım, 3D üretim ve kişiye özel hediyelik</span><span>Görseller bilgisayar render’ıdır. Firma adı, iletişim ve fiyatlar örnektir.</span></footer>
+<div id="taslak" hidden></div>
+<footer><span class="logo">Katman</span><span>Endüstriyel tasarım, 3D üretim ve kişiye özel hediyelik</span><div class="il"><b>İletişim</b><div id="fil"></div></div><nav aria-label="Yasal"><a href="#iletisim">Satıcı bilgileri</a><a href="#iade">Teslimat, iade ve cayma</a><a href="#sozlesme">Mesafeli satış sözleşmesi</a><a href="#kvkk">KVKK aydınlatma</a><a href="#cerez">Çerezler</a></nav><span>Görseller bilgisayar render’ıdır. Fiyatlara tüm vergiler dahildir.</span></footer>
 
 <script>
 // ---- KENDİ BİLGİLERİN: yalnızca burayı değiştirmen yeterli ----
@@ -311,6 +382,18 @@ const AYAR={
   tabla:[256,256,256],          // en büyük baskı ölçüsü, mm
   hazirlik:75, saat:22,         // ₺ sipariş başı, ₺ makine saati
   indirim:[[50,.8],[20,.87],[10,.93]] // adet, fiyat çarpanı
+};
+// Yasal satıcı bilgileri. Boş kalan alan sitede sarı "DOLDURULACAK" olarak görünür; hepsi dolmadan sipariş alma.
+const SATICI={
+  tacir:false,        // şirket ya da tacir isen true (MERSİS istenir), esnaf isen false (vergi numarası istenir)
+  unvan:'',           // esnaf: ad soyad, tacir: ticaret unvanı
+  adres:'',           // açık adres
+  vergi:'',           // vergi kimlik numarası
+  mersis:'',          // yalnızca tacir
+  kep:'',             // kayıtlı elektronik posta
+  oda:'',             // üye olunan meslek odası
+  iadeKargo:'',       // iadede kullanılacak anlaşmalı kargo; iade ücretini satıcı öder
+  hakem:'2027 yılı için 237.000 TL' // tüketici hakem heyeti sınırı, her yıl güncellenir
 };
 // ad, yoğunluk g/cm³, ₺/gram, çekme MPa, sıcaklık °C, açıklama
 const MALZEME=[
@@ -329,6 +412,8 @@ const ISLER=[
   ['braket','Rulman yataklı braket','110 × 70 × 84 mm','PA-CF'],
   ['kutu','Elektronik cihaz kutusu','160 × 86 × 42 mm','ASA'],
   ['flans','Boru flanşı','Ø120 × 40 mm','PETG']];
+// sipariş ayarları, ₺
+const SIPARIS={kargo:90, bedava:1500, paket:40, sure:'3–5 iş günü', odeme:['Havale / EFT','Kapıda ödeme','Elden']};
 // hediyelik fiyatları, ₺
 const ANAHTARLIK={taban:50,mm:.8}, FIGUR={set:320,boyali:480};
 const FIG=[['kedi','Kedi'],['dino','Dinozor'],['astronot','Astronot'],['tavsan','Tavşan'],['cuce','Cüce'],['baykus','Baykuş']];
@@ -349,6 +434,16 @@ const HEDIYE=[
   ['baykus','Baykuş','Boya seti ya da boyalı',320,1,'renklerini dene'],
   ['ayi','Çokgen ayı','Beyaz, 13 cm',220,1],
   ['saksi','Burgulu saksı','Ø12 cm, renk seçenekli',190,3]];
+// ürün seçenekleri. m: yazı alanı [ad, en çok harf], r: renk seçimi [ad, başlangıç], s: seçenek [ad, [[değer, ek ₺]]]
+const BOYALI=['s','Nasıl gelsin?',[['Boyasız, boya seti dahil',0],['Boyalı ve vernikli',FIGUR.boyali-FIGUR.set]]];
+const SECENEK={
+  pati:[['m','Üzerindeki isim',12],['s','Şekil',[['Kemik',0],['Kalp',0],['Pati',0]]],['r','Renk',2]],
+  isimlik:[['m','İsim',12],['r','Harf rengi',0],['r','Taban rengi',10]],
+  kalp:[['m','İsimler',22],['m','Tarih',12],['r','Kalp rengi',2]],
+  ay:[['s','Boy',[['12 cm',0],['18 cm',260]]]],
+  boya:[['s','Figür',FIG.map(f=>[f[1],0])]],
+  ayi:[['r','Renk',0]], saksi:[['s','Boy',[['Ø12 cm',0],['Ø16 cm',90]]],['r','Renk',4]], aile:[],
+  ...Object.fromEntries(FIG.map(f=>[f[0],[BOYALI]]))};
 const ANCH={"0":{"base":[0.7195,0.6539],"ring":[0.7214,0.5744],"planet":[0.6762,0.5745],"sun":[0.5092,0.518],"carrier":[0.6374,0.552],"cover":[0.7233,0.5274],"bolt":[0.6388,0.5404]},"1":{"base":[0.7178,0.6595],"ring":[0.7198,0.5782],"planet":[0.6758,0.5751],"sun":[0.5092,0.5179],"carrier":[0.6365,0.5503],"cover":[0.7221,0.5224],"bolt":[0.6381,0.5322]},"2":{"base":[0.7133,0.6744],"ring":[0.7156,0.5885],"planet":[0.6744,0.5768],"sun":[0.509,0.5176],"carrier":[0.6343,0.5459],"cover":[0.7189,0.5086],"bolt":[0.6362,0.5101]},"3":{"base":[0.7068,0.6957],"ring":[0.7095,0.6032],"planet":[0.6722,0.5791],"sun":[0.5088,0.5171],"carrier":[0.631,0.5395],"cover":[0.7141,0.4885],"bolt":[0.6334,0.4779]},"4":{"base":[0.6992,0.7207],"ring":[0.7023,0.6206],"planet":[0.6692,0.5817],"sun":[0.5085,0.5166],"carrier":[0.6271,0.5319],"cover":[0.7084,0.4646],"bolt":[0.6301,0.4393]},"5":{"base":[0.6913,0.747],"ring":[0.6947,0.6389],"planet":[0.6654,0.5845],"sun":[0.5082,0.5161],"carrier":[0.6229,0.5239],"cover":[0.7023,0.439],"bolt":[0.6265,0.3977]},"6":{"base":[0.6835,0.7726],"ring":[0.6873,0.6569],"planet":[0.4735,0.6116],"sun":[0.508,0.5155],"carrier":[0.6188,0.5159],"cover":[0.6962,0.4134],"bolt":[0.6229,0.3562]},"7":{"base":[0.6763,0.7963],"ring":[0.6804,0.6736],"planet":[0.4813,0.6182],"sun":[0.5077,0.515],"carrier":[0.615,0.5084],"cover":[0.6904,0.3893],"bolt":[0.6195,0.3169]},"8":{"base":[0.6701,0.8169],"ring":[0.6744,0.6882],"planet":[0.4887,0.6239],"sun":[0.5075,0.5146],"carrier":[0.6116,0.5017],"cover":[0.6853,0.3678],"bolt":[0.6164,0.2818]},"9":{"base":[0.6649,0.834],"ring":[0.6694,0.7003],"planet":[0.495,0.6285],"sun":[0.5073,0.5142],"carrier":[0.6087,0.4962],"cover":[0.681,0.3498],"bolt":[0.6139,0.2523]},"10":{"base":[0.661,0.8468],"ring":[0.6656,0.7095],"planet":[0.5,0.6319],"sun":[0.5071,0.5139],"carrier":[0.6066,0.492],"cover":[0.6777,0.3361],"bolt":[0.6119,0.2297]},"11":{"base":[0.6585,0.855],"ring":[0.6632,0.7153],"planet":[0.5032,0.634],"sun":[0.507,0.5137],"carrier":[0.6052,0.4893],"cover":[0.6756,0.3272],"bolt":[0.6107,0.2151]},"12":{"base":[0.6577,0.8579],"ring":[0.6623,0.7174],"planet":[0.5044,0.6348],"sun":[0.507,0.5137],"carrier":[0.6047,0.4883],"cover":[0.6749,0.3241],"bolt":[0.6102,0.2099]}};
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
@@ -432,15 +527,16 @@ function calc(){const q=+$('qty').value,i=+$('inf').value,mi=val('mt');$('qtyv')
   $('pd').textContent=`Parça başı ${nf(k.g,1)} g ve ${sure(k.h)} baskı`+(k.d<1?`. ${q} adet için %${Math.round((1-k.d)*100)} indirim dahil`:'');
   const tb=[...AYAR.tabla].sort((a,b)=>a-b),big=[...cur.s].sort((a,b)=>a-b).some((x,j)=>x>tb[j]);
   $('warn').textContent=big?'Tablaya tek parça sığmıyor, bölünerek basılması gerekir.':Math.max(...cur.s)<3?'Model çok küçük görünüyor. Ölçü birimi mm olmayabilir.':'';
+  cur.it={ad:cur.name,not:`${$('fdim').textContent}, ${MALZEME[mi][0]}, ${Q[val('ql')][0]} katman, ${resin?'dolu':'%'+i+' doluluk'}`,u:k.g*MALZEME[mi][2]+k.h*AYAR.saat,q,sabit:AYAR.hazirlik,dosya:cur.dosya,oz:!!cur.dosya};
   cur.txt=`${cur.name} (${$('fdim').textContent}), ${MALZEME[mi][0]}, ${Q[val('ql')][0]} katman, ${resin?'dolu':'%'+i+' doluluk'}, ${q} adet. Sitedeki tahmin: ${tl(k.tot)}`}
 for(const i of['mat','qual'])$(i).onchange=calc;for(const i of['inf','qty'])$(i).oninput=calc;
 let seq=0;
-const take=async f=>{if(!f)return;seq++;try{if(!/\.stl$/i.test(f.name))throw Error('Şimdilik yalnızca STL okunuyor. Başka biçimleri teklif mesajına ekleyebilirsin.');if(f.size>8e7)throw Error('Dosya 80 MB’tan büyük. Mesajla göndermen daha kolay olur.');load(parse(await f.arrayBuffer()),f.name)}catch(e){$('warn').textContent=e.message}};
+const take=async f=>{if(!f)return;seq++;try{if(!/\.stl$/i.test(f.name))throw Error('Şimdilik yalnızca STL okunuyor. Başka biçimleri teklif mesajına ekleyebilirsin.');if(f.size>8e7)throw Error('Dosya 80 MB’tan büyük. Mesajla göndermen daha kolay olur.');load(parse(await f.arrayBuffer()),f.name);cur.dosya=true;cur.it.dosya=cur.it.oz=true}catch(e){$('warn').textContent=e.message}};
 $('stl').onchange=e=>{take(e.target.files[0]);e.target.value=''};
 const dz=$('drop');for(const n of['dragenter','dragover'])dz.addEventListener(n,e=>{e.preventDefault();dz.classList.add('over')});for(const n of['dragleave','drop'])dz.addEventListener(n,e=>{e.preventDefault();dz.classList.remove('over')});dz.addEventListener('drop',e=>take(e.dataTransfer.files[0]));
 openPart=async(id,go)=>{const x=ISLER.find(q=>q[0]===id),n=++seq;if(go)$('fiyat').scrollIntoView();
   try{const q=await fetch(`model/${id}.json`);if(!q.ok)throw 0;const b=Uint8Array.from(atob((await q.json())[0].stl),c=>c.charCodeAt(0)).buffer;if(n!==seq)return;const mi=MALZEME.findIndex(m=>x[3].startsWith(m[0]));$('mt'+mi).checked=true;load(parse(b),x[1])}catch{if(n===seq){$('fname').textContent='Örnek model açılamadı';$('fdim').textContent='Kendi STL dosyanı seçerek devam edebilirsin.'}}};
-$('use').onclick=()=>{if(!cur)return;const t=$('is'),v=t.value.split('\n').filter(l=>!l.startsWith('Parça: ')).join('\n').trim();t.value=(v?v+'\n':'')+'Parça: '+cur.txt;t.dispatchEvent(new Event('input',{bubbles:true}))};
+$('use').onclick=()=>{if(cur&&cur.it){draw();window.sepetEkle({...cur.it,img:window.kare(r.domElement,'#d6d5d0')})}};
 calc();openPart('braket');
 }catch(e){if(e)console.error(e);$('fname').textContent='Hesaplayıcı bu tarayıcıda çalışmıyor';$('fdim').textContent='Aşağıdaki formla mesaj hazırlayıp dosyanı gönderebilirsin.'}
 $('grid').onclick=e=>{const b=e.target.closest('button');if(b)openPart(b.dataset.id,true)};
@@ -459,15 +555,80 @@ const $=i=>document.getElementById(i),tl=n=>Math.round(n).toLocaleString('tr-TR'
 const radios=(id,name,items,on)=>$(id).insertAdjacentHTML('beforeend',items.map((x,i)=>`<label><input type="radio" id="${name}${i}" name="${name}" value="${i}" ${i===on?'checked':''}><span>${x}</span></label>`).join(''));
 const swat=(id,name,cs,on)=>$(id).insertAdjacentHTML('beforeend',cs.map(([t,c],i)=>`<label title="${t}"><input type="radio" id="${name}${i}" name="${name}" value="${i}" aria-label="${t}" ${i===on?'checked':''}><span style="--c:${c}"></span></label>`).join(''));
 const ind=q=>(AYAR.indirim.find(x=>q>=x[0])||[0,1])[1];
-const ask=(t)=>{const e=$('is'),v=e.value.split('\n').filter(l=>!l.startsWith('Hediyelik: ')).join('\n').trim();e.value=(v?v+'\n':'')+'Hediyelik: '+t;e.dispatchEvent(new Event('input',{bubbles:true}))};
 const RENK=[['Beyaz','#ffffff'],['Siyah','#26222b'],['Kırmızı','#d8283f'],['Pembe','#ff8fb0'],['Turuncu','#ff8a2a'],['Sarı','#ffd23f'],['Yeşil','#3fa86b'],['Turkuaz','#17a398'],['Mavi','#2f6fd1'],['Lacivert','#24386e'],['Mor','#6a3a8a'],['Kahve','#7a4b2f']];
 
 // vitrin
 $('shop').innerHTML='';radios('hflt','hf',['Tümü','Biblo ve figür','Kişiye özel','Ev ve masa'],0);
-const shop=()=>{const f=val('hf');$('shop').innerHTML=HEDIYE.filter(x=>!f||x[4]===f).map(x=>`<button data-id="${x[0]}" class="${x[0]==='aile'?'wide':''}"><img src="img/g_${x[0]}.webp" alt="" loading="lazy"><div><b>${x[1]}</b><span>${x[2]}<br><em>${tl(x[3])}</em>${x[5]?', '+x[5]:''}</span></div></button>`).join('')};
+const shop=()=>{const f=val('hf');$('shop').innerHTML=HEDIYE.filter(x=>!f||x[4]===f).map(x=>`<button data-id="${x[0]}" class="${x[0]==='aile'?'wide':''}"><img src="img/g_${x[0]}.webp" alt="" loading="lazy"><div><b>${x[1]}</b><span>${x[2]}<br><em>${tl(x[3])}</em></span><br><span class="add">${x[0]==='anahtar'?'Tasarla':'Seç, sepete ekle'}</span></div></button>`).join('')};
 $('hflt').onchange=shop;shop();
-$('shop').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=HEDIYE.find(h=>h[0]===b.dataset.id),k=FIG.findIndex(f=>f[0]===x[0]);
-  if(x[0]==='anahtar')location.hash='tasarla';else if(k>=0||x[0]==='boya'){if(k>=0){$('pf'+k).checked=true;pick(k)}location.hash='boya'}else{ask(`${x[1]}, 1 adet. Sitedeki fiyat: ${x[3]} ₺. Üzerine yazılacak: `);location.hash='teklif'}};
+$('shop').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.id==='anahtar')location.hash='tasarla';else urun(HEDIYE.find(h=>h[0]===b.dataset.id))};
+
+// === sepet
+const esc=t=>String(t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+let CART=[];try{const c=JSON.parse(localStorage.getItem('katman-sepet'));if(Array.isArray(c))CART=c.filter(x=>x&&x.ad&&x.u>0&&x.q>0)}catch{}
+const satir=x=>Math.round((x.sabit||0)+x.u*ind(x.q)*x.q),adet=()=>CART.reduce((a,x)=>a+x.q,0);
+const kare=window.kare=(c,bg)=>{try{const k=document.createElement('canvas');k.width=k.height=200;const x=k.getContext('2d'),m=Math.min(c.width,c.height),z=Math.min(c.width,m*1.25);x.fillStyle=bg;x.fillRect(0,0,200,200);const h=200*m/z;x.drawImage(c,(c.width-z)/2,(c.height-m)/2,z,m,0,(200-h)/2,200,h);return k.toDataURL('image/jpeg',.82)}catch{return''}};
+let tz=0;const sepetEkle=window.sepetEkle=x=>{const o=CART.find(y=>y.ad===x.ad&&y.not===x.not);if(o){o.q=Math.min(500,o.q+x.q);o.img=x.img}else CART.push(x);$('sson').hidden=$('kontrol').hidden=true;kaydet();$('tt').textContent=x.ad+' sepete eklendi';$('toast').hidden=false;clearTimeout(tz);tz=setTimeout(()=>$('toast').hidden=true,5000)};
+const kaydet=()=>{try{localStorage.setItem('katman-sepet',JSON.stringify(CART))}catch{}ciz()};
+const kargoVar=()=>val('ot')===0,topla=()=>{const a=CART.reduce((t,x)=>t+satir(x),0),p=$('opk').checked?SIPARIS.paket:0,k=kargoVar()&&a<SIPARIS.bedava?SIPARIS.kargo:0;return{a,p,k,t:a+p+k}};
+radios('otes','ot',['Kargo','Elden teslim'],0);radios('oode','oo',SIPARIS.odeme,0);$('opkt').textContent=`Hediye paketi ve not kartı (+${tl(SIPARIS.paket)})`;$('osm').textContent=`Hazırlanma süresi ${SIPARIS.sure}. Kart bilgisi istenmez; sipariş, son adımda WhatsApp mesajını gönderdiğinde bize ulaşır. Fiyatlara tüm vergiler dahildir. Türkiye’nin her yerine gönderilir.`;
+const ciz=()=>{const n=adet();$('cartn').textContent=n;$('cartb').setAttribute('aria-label',`Sepet, ${n} ürün`);const son=!$('sson').hidden,kt=!$('kontrol').hidden;$('sbos').hidden=n>0||son||kt;$('sdolu').hidden=!n||son||kt;$('sh').textContent=son?'Son adım: mesajı gönder':kt?'Son kontrol':'Siparişin';
+  $('items').innerHTML=CART.map((x,i)=>`<div class="it"><img src="${esc(x.img||'img/g_boya.webp')}" alt=""><div><b>${esc(x.ad)}</b><p>${esc(x.not||'')}</p><p>${x.oz?'Kişiye özel, cayma hakkı yok':'14 gün cayma hakkı var'}</p>${x.dosya?'<p>STL dosyanı WhatsApp mesajına eklemeyi unutma.</p>':''}<div class="ln"><div class="qty"><button data-d="-1" data-i="${i}" aria-label="Azalt" ${x.q<2?'disabled':''}>−</button><output>${x.q}</output><button data-d="1" data-i="${i}" aria-label="Artır">+</button></div><button class="rm" data-i="${i}">Kaldır</button></div></div><div style="text-align:right"><strong>${tl(satir(x))}</strong>${x.q>1?`<p>tanesi ${tl(satir(x)/x.q)}</p>`:''}</div></div>`).join('');
+  const s=topla(),k=SIPARIS.bedava-s.a,L=(a,b,c='')=>`<div class="l ${c}"><span>${a}</span><span>${b}</span></div>`;
+  $('sums').innerHTML=L(`Ürünler (${n})`,tl(s.a))+(s.p?L('Hediye paketi',tl(s.p)):'')+L(kargoVar()?'Kargo':'Elden teslim',s.k?tl(s.k):'Ücretsiz')+(kargoVar()&&k>0?`<div><small>Ücretsiz kargo için ${tl(k)} daha ekle</small><div class="free"><i style="width:${s.a/SIPARIS.bedava*100}%"></i></div></div>`:'')+L('Toplam',tl(s.t),'tot');
+  for(const e of document.querySelectorAll('.kg'))e.hidden=!kargoVar()};
+$('items').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;if(b.dataset.d){CART[i].q=Math.min(500,Math.max(1,CART[i].q+ +b.dataset.d))}else CART.splice(i,1);kaydet();const q=b.dataset.d&&$('items').querySelector(`[data-i="${i}"][data-d="${b.dataset.d}"]`);q&&!q.disabled&&q.focus()};
+for(const i of['otes','oode','opk'])$(i).onchange=ciz;
+$('of').oninput=e=>{e.target.removeAttribute('aria-invalid');$('oerr').textContent=''};
+$('of').onsubmit=e=>{e.preventDefault();if(!CART.length)return;const v=i=>$(i).value.trim(),need=['oad','otel',...(kargoVar()?['oil','oilce','oadr']:[])],tel=v('otel').replace(/\D/g,'').replace(/^(90|0)/,''),bad=need.filter(i=>!v(i)||(i==='otel'&&!/^5\d{9}$/.test(tel)));
+  need.forEach(i=>bad.includes(i)?$(i).setAttribute('aria-invalid','true'):$(i).removeAttribute('aria-invalid'));
+  if(bad.length){$('oerr').textContent=bad.length===1&&bad[0]==='otel'&&v('otel')?'Cep telefonunu 05xx xxx xx xx biçiminde yaz.':'Kırmızı işaretli alanları doldur.';$(bad[0]).focus();return}
+  for(const i of['k1','k2','k3'])$(i).checked=false;$('kerr').textContent='';$('k3l').hidden=!CART.some(x=>x.oz);
+  const B={ad:v('oad'),tel:'0'+tel,adres:kargoVar()?`${v('oadr')}, ${v('oilce')} / ${v('oil')}`:'Elden teslim'},s=topla();
+  $('kozet').innerHTML=urunTablo(s)+`<p><b>${esc(B.ad)}</b>, ${esc(B.tel)}<br>${esc(B.adres)}<br>Ödeme: ${SIPARIS.odeme[val('oo')]}</p>`;$('kon').innerHTML=onBilgi(B,s);$('ksoz').innerHTML=sozlesme(B,s);$('kontrol').hidden=false;ciz();scrollTo(0,0)};
+$('kgeri').onclick=()=>{$('kontrol').hidden=true;ciz();scrollTo(0,0)};
+$('kok').onclick=()=>{if(['k1','k2','k3'].some(i=>!$(i).closest('label').hidden&&!$(i).checked)){$('kerr').textContent='Devam etmek için kutuları işaretle.';return}
+  const v=i=>$(i).value.trim(),tel=v('otel').replace(/\D/g,'').replace(/^(90|0)/,'');
+  const d=new Date(),no='K'+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+Math.random().toString(36).slice(2,6).toUpperCase(),s=topla();
+  const m=[`Sipariş ${no}`,'',...CART.map(x=>`• ${x.q} × ${x.ad}${x.not?' ('+x.not+')':''}: ${tl(satir(x))}${x.dosya?' [STL dosyası eklenecek]':''}${x.oz?' [kişiye özel]':''}`),'',...(s.p?[`Hediye paketi: ${tl(s.p)}`]:[]),`${kargoVar()?'Kargo':'Elden teslim'}: ${s.k?tl(s.k):'ücretsiz'}`,`Toplam: ${tl(s.t)}`,`Ödeme: ${SIPARIS.odeme[val('oo')]}`,'',`${v('oad')}, 0${tel}`,...(kargoVar()?[`${v('oadr')}, ${v('oilce')} / ${v('oil')}`]:[]),...(v('onot')?[`Not: ${v('onot')}`]:[]),'',`Ön bilgilendirme formunu ve mesafeli satış sözleşmesini ${d.toLocaleString('tr-TR',{dateStyle:'short',timeStyle:'short'})} tarihinde okuyup onayladım.`].join('\n');
+  $('sno').textContent=`Sipariş numaran ${no}. Aşağıdaki mesajı WhatsApp’tan gönderdiğinde siparişin bize ulaşır. Siparişi aldığımızı, ödeme bilgisini ve sözleşmenin bir kopyasını aynı yazışmadan göndeririz.`;$('smsg').textContent=m;$('swa').href=`https://wa.me/${AYAR.whatsapp}?text=${encodeURIComponent(m)}`;$('scm').textContent='';$('kontrol').hidden=true;$('sson').hidden=false;ciz();scrollTo(0,0)};
+$('sbel').onclick=async()=>{const t=['ÖN BİLGİLENDİRME FORMU',$('kon').innerText,'MESAFELİ SATIŞ SÖZLEŞMESİ',$('ksoz').innerText,$('smsg').textContent].join('\n\n');try{await navigator.clipboard.writeText(t);$('scm').textContent='Sözleşme ve form kopyalandı.'}catch{$('scm').textContent='Kopyalanamadı. Metinlere sayfanın altındaki yasal bağlantılardan ulaşabilirsin.'}};
+$('scp').onclick=async()=>{try{await navigator.clipboard.writeText($('smsg').textContent);$('scm').textContent='Mesaj kopyalandı.'}catch{$('scm').textContent='Kopyalanamadı, metni elle seçip kopyala.'}};
+// === yasal metinler
+const eks=(t,ad)=>t?esc(t):`<span class="eks">DOLDURULACAK: ${ad}</span>`;
+const SB=[[SATICI.tacir?'Ticaret unvanı':'Ad soyad',eks(SATICI.unvan,SATICI.tacir?'ticaret unvanı':'ad soyad')],['İşletme adı','Katman'],['Adres',eks(SATICI.adres,'açık adres')],SATICI.tacir?['MERSİS no',eks(SATICI.mersis,'MERSİS no')]:['Vergi kimlik no',eks(SATICI.vergi,'vergi no')],['Telefon',esc(AYAR.telefon)],['E-posta',esc(AYAR.eposta)],['KEP',eks(SATICI.kep,'KEP adresi')],['Meslek odası',eks(SATICI.oda,'meslek odası')]];
+const tb=a=>`<table>${a.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table>`;
+const urunTablo=s=>tb([...CART.map(x=>[`${x.q} × ${esc(x.ad)}`,`${esc(x.not||'')}<br>${x.oz?'Kişiye özel, cayma hakkı yok':'14 gün cayma hakkı var'}`,`<span style="white-space:nowrap">${tl(satir(x))}</span>`]),...(s.p?[['Hediye paketi','',tl(s.p)]]:[]),[kargoVar()?'Kargo':'Elden teslim','',s.k?tl(s.k):'Ücretsiz'],['Ödenecek toplam','Tüm vergiler dahil',`<b>${tl(s.t)}</b>`]]);
+const CAYMA=()=>`<p>Tüketici, ürünü teslim aldığı günden itibaren <b>14 gün içinde</b> gerekçe göstermeden ve cezai şart ödemeden cayabilir. Ürün teslim edilmeden önce de cayabilir. Bunun için cayma formunu ya da açık bir cayma beyanını ${esc(AYAR.eposta)} adresine veya satıcının açık adresine göndermesi yeterlidir.</p>
+<p>Ürün, cayma bildiriminden sonra 14 gün içinde geri gönderilir. İade taşıyıcısı: ${eks(SATICI.iadeKargo,'iade kargo firması')}. Bu taşıyıcıyla gönderilen iadede kargo ücreti tüketiciden alınmaz. Taşıyıcının tüketicinin bulunduğu yerde şubesi yoksa ürün ek ücret istenmeden adresten aldırılır.</p>
+<p>Satıcı, ürün bu taşıyıcıya teslim edildikten sonra 14 gün içinde, teslimat ücreti dahil aldığı bütün ödemeyi tek seferde ve ödeme aracına uygun biçimde iade eder. Başka bir taşıyıcı kullanılırsa süre, ürün satıcıya ulaşınca başlar.</p>`;
+const ISTISNA=`<p>Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan ürünlerde cayma hakkı yoktur (Mesafeli Sözleşmeler Yönetmeliği madde 15/1-b). İsim, tarih veya özel yazı taşıyan ürünler, renklerini müşterinin belirlediği boyalı figürler ve müşterinin dosyasından üretilen parçalar bu gruptadır. Sepette her ürünün yanında cayma hakkının olup olmadığı yazar.</p>`;
+const AYIP=`<p>Ürün ayıplı, hasarlı ya da siparişten farklıysa kişiye özel olsa bile tüketicinin hakları saklıdır. Tüketici; sözleşmeden dönme, ayıp oranında indirim, ücretsiz onarım veya ayıpsız benzeriyle değişim haklarından birini seçebilir (6502 sayılı Kanun madde 11).</p>`;
+const HAKEM=`<p>Tüketici, şikâyetini önce satıcıya iletebilir. Uyuşmazlıkta, parasal sınırın altında (${esc(SATICI.hakem)}) il veya ilçe tüketici hakem heyetine; üstünde ise dava açmadan önce arabulucuya başvurmak şartıyla tüketici mahkemesine başvurulabilir. Başvuru, tüketicinin yerleşim yerinde ya da işlemin yapıldığı yerde yapılabilir.</p>`;
+const TESLIM=()=>`<p>Hazırlanma süresi ${SIPARIS.sure}, kargo süresi buna eklenir. Kişiye özel hazırlanmayan ürünler sipariş ulaştıktan sonra en geç 30 gün içinde teslim edilir. Gönderim Türkiye genelinedir; kargo ücreti ${tl(SIPARIS.kargo)}, ${tl(SIPARIS.bedava)} ve üzeri siparişte ücretsizdir. Teslime kadar oluşan kayıp ve hasardan satıcı sorumludur. Süresinde teslim edilmezse tüketici sözleşmeyi feshedebilir.</p><p>Kabul edilen ödeme yolları: ${SIPARIS.odeme.join(', ')}.</p>`;
+const onBilgi=(b,s)=>`<h3>1. Satıcı</h3>${tb(SB)}<p>Şikâyetler aynı telefon ve e-posta adresine iletilir.</p><h3>2. Ürünler ve toplam fiyat</h3>${urunTablo(s)}<h3>3. Ödeme ve teslimat</h3><p>Ödeme: ${SIPARIS.odeme[val('oo')]}. Teslimat: ${esc(b.adres)}.</p>${TESLIM()}<h3>4. Cayma hakkı</h3>${CAYMA()}<h3>5. Cayma hakkının olmadığı ürünler</h3>${ISTISNA}<h3>6. Başvuru yolları</h3>${HAKEM}`;
+const sozlesme=(b,s)=>`<h3>1. Taraflar</h3><p><b>Satıcı</b></p>${tb(SB)}<p><b>Alıcı</b></p>${b?tb([['Ad soyad',esc(b.ad)],['Telefon',esc(b.tel)],['Teslimat adresi',esc(b.adres)]]):'<p>Sipariş formunda bildirilen ad, telefon ve adres.</p>'}<h3>2. Konu ve bedel</h3>${s?urunTablo(s):'<p>Sipariş özetinde nitelikleri, adedi ve tüm vergiler dahil fiyatı yazan ürünler.</p>'}<p>Ön bilgilendirme formu bu sözleşmenin ayrılmaz parçasıdır. Sözleşme, satıcı siparişi aldığını bildirince kurulur.</p><h3>3. Teslimat ve ödeme</h3>${TESLIM()}<h3>4. Cayma hakkı</h3>${CAYMA()}${ISTISNA}<h3>5. Ayıplı ürün</h3>${AYIP}<h3>6. Uyuşmazlık</h3>${HAKEM}<h3>7. Saklama</h3><p>Sözleşmenin bir kopyası alıcıya gönderilir. Satıcı, işleme ait bilgi ve belgeleri üç yıl saklar.</p>`;
+{const E=[SATICI.unvan,SATICI.adres,SATICI.tacir?SATICI.mersis:SATICI.vergi,SATICI.kep,SATICI.oda,SATICI.iadeKargo].filter(x=>!x).length;if(E){$('taslak').hidden=false;$('taslak').textContent=`Taslak site: ${E} zorunlu satıcı bilgisi eksik. Telefon, e-posta ve fiyatlar da örnek. Bunlar tamamlanmadan sipariş alma.`}}
+$('fil').innerHTML=SB.map(x=>`${x[0]}: ${x[1]}`).join('<br>');
+$('iletisim').innerHTML='<h2>Satıcı ve iletişim</h2>'+tb(SB);
+$('iade').innerHTML=`<h2>Teslimat, iade ve cayma</h2><h3>Teslimat</h3>${TESLIM()}<h3>Cayma hakkı</h3>${CAYMA()}<h3>Cayma hakkının olmadığı ürünler</h3>${ISTISNA}<h3>Ayıplı ya da hasarlı ürün</h3>${AYIP}<h3>Başvuru yolları</h3>${HAKEM}<h3>Örnek cayma formu</h3><p>Yalnızca caymak istersen doldurup gönder.</p><p>Kime: ${SB[0][1]}, ${SB[2][1]}, ${esc(AYAR.eposta)}<br>Bu formla aşağıdaki malların satışına ilişkin sözleşmeden cayma hakkımı kullandığımı beyan ederim.<br>Sipariş tarihi veya teslim tarihi:<br>Cayma hakkına konu mal:<br>Malın bedeli:<br>Tüketicinin adı ve soyadı:<br>Tüketicinin adresi:<br>Tüketicinin imzası (yalnızca kâğıtta gönderilirse):<br>Tarih:</p>`;
+$('sozlesme').innerHTML='<h2>Mesafeli satış sözleşmesi</h2><p>Sipariş verirken bu metin senin bilgilerin ve ürünlerinle doldurulmuş olarak gösterilir.</p><h3>Sipariş adımları</h3><ul><li>Ürünü ve seçeneklerini seçip sepete ekle.</li><li>Teslimat ve ödeme yolunu gir.</li><li>Son kontrol ekranında bilgileri incele; yanlışsa geri dönüp düzelt.</li><li>Onayla ve mesajı gönder. Siparişi aldığımızı yazılı olarak bildiririz.</li></ul>'+sozlesme();
+$('kvkk').innerHTML=`<h2>KVKK aydınlatma metni</h2><p>6698 sayılı Kişisel Verilerin Korunması Kanunu madde 10 uyarınca, veri sorumlusu ${SB[0][1]} tarafından hazırlanmıştır.</p><h3>Hangi veriler, ne için</h3>${tb([['Ad soyad, telefon, adres','Siparişi hazırlamak, teslim etmek, seninle iletişim kurmak'],['Sipariş içeriği, isim ve yazılar, gönderdiğin dosya ve fotoğraflar','Ürünü üretmek'],['Ödeme ve fatura bilgileri','Ödemeyi eşleştirmek, belge düzenlemek']])}<h3>Hukuki sebep</h3><p>Sözleşmenin kurulması ve ifası, hukuki yükümlülüğün yerine getirilmesi ve bir hakkın tesisi veya korunması (madde 5/2-c, ç, e). Bu işlemler için ayrıca açık rıza istenmez. Fotoğrafta başka biri varsa onu bilgilendirip göndermen gerekir.</p><h3>Nasıl toplanır, kime aktarılır</h3><p>Veriler sipariş mesajıyla, WhatsApp, e-posta ve telefonla elektronik ortamda toplanır. Sipariş formuna yazdıkların bu sitede saklanmaz; mesajı gönderdiğinde bize ulaşır. Teslimat için kargo firmasına, yasal zorunlulukta yetkili kurumlara ve mali müşavire aktarılır. WhatsApp’ın sunucuları yurt dışındadır; kullanmak istemezsen siparişini telefonla ya da e-postayla verebilirsin.</p><h3>Saklama</h3><p>Sipariş kayıtları en az üç yıl, fatura ve defter kayıtları vergi mevzuatındaki süre boyunca saklanır, sonra silinir.</p><h3>Hakların</h3><p>Kanunun 11. maddesine göre verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını ve aktarıldığı kişileri öğrenme, düzeltme, silme veya yok etme isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnızca otomatik analizle aleyhine çıkan sonuca itiraz etme ve zararının giderilmesini isteme hakkın var. Başvurunu ${esc(AYAR.eposta)} adresine gönderebilirsin; en geç 30 gün içinde yanıtlanır.</p>`;
+$('cerez').innerHTML='<h2>Çerezler</h2><p>Bu sayfa reklam ya da takip çerezi kullanmaz. Sepetin, kaybolmaması için yalnızca kendi tarayıcında (yerel depolama) tutulur; sepeti boşaltınca silinir. Yazı tipleri Google Fonts’tan, 3D görüntüleme kodu cdnjs’ten yüklenir; bu sırada IP adresin bu sağlayıcılara iletilir.</p>';
+$('urunguvenligi').innerHTML='<h2>Ürün güvenliği</h2><p>Figür, biblo ve anahtarlıklar dekoratif üründür, oyuncak değildir ve 14 yaş ve üzeri içindir. Küçük parça içerir, boğulma tehlikesi vardır. Gıdayla temasa uygun değildir. PLA ürünleri sıcak araçta ve güneşte bırakma.</p><p>Telifli çizgi film, oyun karakteri ve markalı logolar, hak sahibinin izni olmadan basılmaz.</p>';
+$('sgeri').onclick=()=>{$('sson').hidden=true;ciz();scrollTo(0,0)};$('syeni').onclick=()=>{CART=[];$('sson').hidden=true;kaydet()};
+
+// === ürün penceresi
+const urun=x=>{const o=SECENEK[x[0]]||[],k=FIG.findIndex(f=>f[0]===x[0]);let q=1;
+  $('df').innerHTML=`<img class="ph" src="img/g_${x[0]}.webp" alt=""><div class="bd"><h2 id="dt">${x[1]}</h2><p>${x[2]}</p>`+o.map((a,i)=>a[0]==='m'?`<label class="fld" for="d${i}">${a[1]}<input id="d${i}" maxlength="${a[2]}" autocomplete="off"></label>`:`<fieldset class="${a[0]==='r'?'sw':'seg'}" id="d${i}"><legend>${a[1]}</legend></fieldset>`).join('')+(k>=0?'<a href="#boya" id="dren" style="font-weight:600">Renklerini kendin seçmek ister misin? Figürü boya</a>':'')+`<div class="qty"><button type="button" data-d="-1" aria-label="Azalt">−</button><output id="dq">1</output><button type="button" data-d="1" aria-label="Artır">+</button></div><div class="err" id="derr" role="alert"></div><div class="buy"><div aria-live="polite"><b id="dp"></b><span id="di"></span></div><button class="btn">Sepete ekle</button></div></div><button type="button" class="x" aria-label="Kapat">×</button>`;
+  o.forEach((a,i)=>{if(a[0]==='r')swat('d'+i,'dr'+i,RENK,a[2]);if(a[0]==='s')radios('d'+i,'dr'+i,a[2].map(z=>z[0]+(z[1]?` (+${tl(z[1])})`:'')),0)});
+  const birim=()=>x[3]+o.reduce((t,a,i)=>t+(a[0]==='s'?a[2][val('dr'+i)][1]:0),0),yaz=()=>{const u=birim();$('dq').textContent=q;$('dp').textContent=tl(u*ind(q)*q);$('di').textContent=q>=10?`Tanesi ${tl(u*ind(q))}, adet indirimi dahil`:'10 adetten sonra indirim var'};yaz();
+  $('df').onchange=yaz;$('df').oninput=()=>$('derr').textContent='';
+  $('df').onclick=e=>{const b=e.target.closest('button,a');if(!b)return;if(b.className==='x')$('dlg').close();else if(b.dataset.d){q=Math.min(500,Math.max(1,q+ +b.dataset.d));yaz()}else if(b.id==='dren'){$('dlg').close();$('pf'+k).checked=true;pick(k)}};
+  $('df').onsubmit=e=>{e.preventDefault();const bos=o.findIndex((a,i)=>a[0]==='m'&&!$('d'+i).value.trim());if(bos>=0){$('derr').textContent=o[bos][1]+' alanını doldur.';$('d'+bos).focus();return}
+    sepetEkle({ad:x[1],not:o.map((a,i)=>a[0]==='m'?`${a[1]}: "${$('d'+i).value.trim()}"`:a[0]==='r'?`${a[1]}: ${RENK[val('dr'+i)][0]}`:a[2][val('dr'+i)][0]).join(', '),u:birim(),q,oz:o.some(a=>a[0]==='m'),img:`img/g_${x[0]}.webp`});$('dlg').close()};
+  $('dlg').showModal()};
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
 
 // ortak 3B sahne
 const T=window.THREE,C=c=>new T.Color(c).convertSRGBToLinear();
@@ -503,7 +664,7 @@ const plate=(i,L)=>{ // [kenar, delik, halka yönü, yazı genişliği, yazı y]
   const w=L*.36,h=L*.34,r=h*.36,p=[];for(const[x,y,a,b]of[[w,h*.3,-60,150],[-w,h*.3,30,240],[-w,-h*.3,120,330],[w,-h*.3,210,420]])for(let k=0;k<=24;k++){const t=(a+(b-a)*k/24)*Math.PI/180;p.push([x+r*Math.cos(t),y+r*Math.sin(t)])}return[p,[0,h*.36],90,L*.68,-h*.1,0]};
 async function key(){const id=++kn,f=FONTS[val('kf')],si=val('ks'),L=+$('kboy').value,q=+$('kqty').value,t=$('kad').value.trim()||'İsim';
   $('kboyv').textContent=L+' mm';$('kqtyv').textContent=q;const one=(ANAHTARLIK.taban+ANAHTARLIK.mm*L)*ind(q);$('kprice').textContent=tl(one*q);$('kinfo').textContent=q>1?`Tanesi ${tl(one)}, metal halka dahil`:'Metal halka dahil';
-  $('kuse').onclick=()=>ask(`İsimli anahtarlık "${t}", ${['yuvarlak','el yazısı','tombul'][val('kf')]} yazı, zemin ${ZEMIN[si].toLowerCase()} (${RENK[val('ka')][0]}), yazı ${RENK[val('kb')][0]}, ${L} mm, ${q} adet. Sitedeki fiyat: ${tl(one*q)}`);
+  $('kuse').onclick=()=>{K&&K.draw();sepetEkle({ad:'İsimli anahtarlık',not:`"${t}", ${['yuvarlak','el yazısı','tombul'][val('kf')]} yazı, zemin ${ZEMIN[si].toLocaleLowerCase('tr')} (${RENK[val('ka')][0]}), yazı ${RENK[val('kb')][0]}, ${L} mm`,u:ANAHTARLIK.taban+ANAHTARLIK.mm*L,q,oz:true,img:K?kare(K.r.domElement,'#ffb8c6'):'img/g_anahtar.webp'})};
   if(!FN[f])FN[f]=new T.Font(await J(`model/font-${f}.json`));if(id!==kn)return;
   let sh=FN[f].generateShapes(t,100);if(!sh.length)return;const box=new T.Box2();for(const x of sh)for(const p of x.getPoints(8))box.expandByPoint(p);
   const pl=si?plate(si,L):null,m=box.getCenter(new T.Vector2()),z=box.getSize(new T.Vector2()),k=Math.min((pl?pl[3]:L-7)/z.x,(pl?L*.3:26)/z.y),ox=pl?pl[5]:0,oy=pl?pl[4]:0,tr=p=>[(p.x-m.x)*k+ox,(p.y-m.y)*k+oy];
@@ -531,7 +692,7 @@ const hex=()=>own?$('pown').value:RENK[val('pc')][1],rad=h=>(RENK.find(r=>r[1]==
 const paintAll=()=>{parts.forEach(p=>p.m.material.color.copy(C(p.now)));$('preg').innerHTML=parts.map((p,i)=>`<button data-i="${i}"><i style="background:${p.now}"></i>${AD[p.ad]||p.ad}</button>`).join('');$('pundo').disabled=!undo.length;B&&B.draw();pbuy()};
 const push=()=>undo.push(parts.map(p=>p.now)),dye=i=>{const h=hex();if(parts[i].now===h)return;push();parts[i].now=h;$('pmsg').textContent=(AD[parts[i].ad]||parts[i].ad)+' boyandı';paintAll()};
 const pbuy=()=>{const f=FIG[val('pf')],us=val('pk')===1,pr=us?FIGUR.boyali:FIGUR.set;$('pprice').textContent=tl(pr);$('pinfo').textContent=us?'9–10 cm, elde boyanmış ve vernikli':'9–10 cm figür, 6 boya ve fırça';
-  $('puse').onclick=()=>ask(`${f[1]} figürü, ${us?parts.every(p=>p.now===p.renk)?'örnek renklerle boyalı':'boyalı ('+parts.filter(p=>p.now!==BOS).map(p=>(AD[p.ad]||p.ad)+' '+(p.now===p.renk?'örnekteki gibi':rad(p.now))).join(', ')+')':'boyasız, boya seti dahil'}. Sitedeki fiyat: ${tl(pr)}`)};
+  $('puse').onclick=()=>{B&&B.draw();sepetEkle({ad:f[1]+' figürü',not:us?(parts.every(p=>p.now===p.renk)?'örnek renklerle boyalı':'boyalı: '+parts.filter(p=>p.now!==BOS).map(p=>(AD[p.ad]||p.ad)+' '+(p.now===p.renk?'örnekteki gibi':rad(p.now))).join(', ')):'boyasız, boya seti dahil',u:pr,q:1,oz:!!us&&!parts.every(p=>p.now===p.renk),img:B?kare(B.r.domElement,'#fff3cc'):`img/g_${f[0]}.webp`})}};
 async function pick(i){const n=++pn;$('pmsg').textContent='Figür yükleniyor';let d;try{d=await J(`model/fig-${FIG[i][0]}.json`)}catch{if(n===pn)$('pmsg').textContent='Figür açılamadı';return}if(n!==pn||!B)return;
   parts.forEach(p=>{p.m.geometry.dispose();p.m.material.dispose()});B.f.clear();undo=[];const by=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)).buffer;
   parts=d.map((q,j)=>{const g=new T.BufferGeometry(),v=new Int16Array(by(q.p)),o=new Float32Array(v.length);for(let k=0;k<v.length;k+=3){o[k]=v[k]/50;o[k+1]=v[k+2]/50;o[k+2]=-v[k+1]/50}g.setAttribute('position',new T.BufferAttribute(o,3));g.setIndex(new T.BufferAttribute(new Uint16Array(by(q.i)),1));g.computeVertexNormals();
@@ -546,7 +707,7 @@ let on=false;
 const start=()=>{if(on)return;on=true;try{if(!T)throw 0;
   K=stage($('kview'),'Tasarladığın anahtarlığın 3D görünüşü. Çevirmek için sürükle.',[[-70,90,190],[-50,110,190],[-90,70,190]]);K.g.rotation.set(-.1,.12,.12);
   {let x=null,y;const e=K.r.domElement;e.onpointerdown=v=>{x=v.clientX;y=v.clientY;e.setPointerCapture(v.pointerId)};e.onpointermove=v=>{if(x===null)return;const l=(a,m)=>Math.max(-m,Math.min(m,a));K.g.rotation.y=l(K.g.rotation.y+(v.clientX-x)*.006,.75);K.g.rotation.x=l(K.g.rotation.x+(v.clientY-y)*.006,.6);x=v.clientX;y=v.clientY;K.draw()};e.onpointerup=e.onpointercancel=()=>x=null}
-  let kt=0;const later=()=>{cancelAnimationFrame(kt);kt=requestAnimationFrame(()=>key().catch(()=>$('kinfo').textContent='Önizleme açılamadı, yine de sipariş mesajı hazırlayabilirsin.'))};
+  let kt=0;const later=()=>{cancelAnimationFrame(kt);kt=requestAnimationFrame(()=>key().catch(()=>$('kinfo').textContent='Önizleme açılamadı, yine de sepete ekleyebilirsin.'))};
   for(const i of['kad','kboy','kqty'])$(i).oninput=later;for(const i of['kfont','kshape','kc1','kc2'])$(i).onchange=later;later();
   B=stage($('pview'),'Boyanacak figür. Bir bölgesine dokununca seçili renge boyanır.',[[-90,190,120],[-70,190,140],[-110,180,100]]);B.f=new T.Group();B.g.add(B.f);const fl=new T.Mesh(new T.PlaneGeometry(1500,1500),new T.ShadowMaterial({opacity:.28,color:C('#7a5200')}));fl.rotation.x=-Math.PI/2;fl.receiveShadow=true;B.g.add(fl);
   B.cam=()=>{const D=Math.max(300,245/B.c.aspect);B.c.position.set(0,50+D*.2,D);B.c.lookAt(0,48,0)};
@@ -554,11 +715,12 @@ const start=()=>{if(on)return;on=true;try{if(!T)throw 0;
    e.onpointerup=v=>{x=null;if(s>7)return;const b=e.getBoundingClientRect();rc.setFromCamera({x:(v.clientX-b.left)/b.width*2-1,y:1-(v.clientY-b.top)/b.height*2},B.c);const h=rc.intersectObjects(B.f.children)[0];if(h)dye(h.object.userData)}}
   B.fit();pick(val('pf'))}catch(e){if(e)console.error(e);$('kinfo').textContent='3D önizleme bu tarayıcıda açılamadı.';$('pmsg').textContent='3D görünüm bu tarayıcıda açılamadı.'}};
 pbuy();
-const TF={end:['Projeni anlat','Örnek: Konveyör sensörü için braket, 40 adet, 60 °C ortam, M5 bağlantı'],hed:['Hediyeni anlat','Örnek: 12 Şubat’a isimli 20 anahtarlık, isim listesi ekte']};
-const route=()=>{const h=location.hash.slice(1),t=h&&$(h),v=t&&$('hed').contains(t)?'hed':t&&$('end').contains(t)?'end':document.body.dataset.v||'end';
-  document.body.dataset.v=v;$('hed').hidden=v!=='hed';$('end').hidden=v!=='end';$('ne').hidden=v!=='end';$('nh').hidden=v!=='hed';for(const a of document.querySelectorAll('.sw2 a'))a.dataset.t===v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
-  $('th').textContent=TF[v][0];$('is').placeholder=TF[v][1];if(v==='hed')start();if(t){if(h==='hediyelik'||h==='endustriyel')scrollTo(0,0);else t.scrollIntoView()}};
-addEventListener('hashchange',route);route();
+const TF={end:['Projeni anlat','Örnek: Konveyör sensörü için braket, 40 adet, 60 °C ortam, M5 bağlantı'],hed:['Hediyeni anlat','Örnek: Köpeğimin fotoğrafından biblo, 10 cm, boyalı']};
+let yer='end';
+const route=()=>{const h=location.hash.slice(1),t=h&&$(h),g=t&&['hed','end','sip','yas'].find(i=>$(i).contains(t));if(g)yer=g;else if(yer==='sip'||yer==='yas')yer=document.body.dataset.v;
+  if(yer==='hed'||yer==='end')document.body.dataset.v=yer;const v=document.body.dataset.v;for(const i of['hed','end','sip','yas'])$(i).hidden=i!==yer;$('teklif').hidden=yer==='sip'||yer==='yas';$('ne').hidden=v!=='end';$('nh').hidden=v!=='hed';for(const a of document.querySelectorAll('.sw2 a'))a.dataset.t===yer?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');
+  $('toast').hidden=true;$('th').textContent=TF[v][0];$('is').placeholder=TF[v][1];if(yer==='hed')start();if(yer==='sip')ciz();if(t){if(/^(hediyelik|endustriyel|sepet|yasal)$/.test(h))scrollTo(0,0);else{const git=()=>t.scrollIntoView({behavior:'instant'});git();requestAnimationFrame(git);document.fonts&&document.fonts.ready.then(()=>location.hash.slice(1)===h&&git())}}};
+ciz();addEventListener('hashchange',route);route();
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();route()}});
 }
 </script>
