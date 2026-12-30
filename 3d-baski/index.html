@@ -33,12 +33,12 @@ header .btn{min-height:44px;font-size:16px;padding:8px 18px}
 #hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:0 32px;padding:0 var(--g) 20px;align-items:center}
 .intro{display:grid;gap:20px}.intro p{font-size:19px}
 #rig{position:relative;height:clamp(500px,calc(100vh - 90px),740px);--iw:calc(100% - 118px)}
-#rig canvas{position:absolute;left:0;top:0;width:var(--iw);height:calc(100% - 60px);object-fit:contain;-webkit-mask:linear-gradient(90deg,#0000,#000 9% 91%,#0000),linear-gradient(#000 90%,#0000);mask:linear-gradient(90deg,#0000,#000 9% 91%,#0000),linear-gradient(#000 90%,#0000);mask-composite:intersect;-webkit-mask-composite:source-in}
+#rig canvas{position:absolute;left:0;top:0;width:var(--iw);height:calc(100% - 60px);object-fit:contain}
 #rig svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
 #rig ul{list-style:none;margin:0;padding:0}#rig li{position:absolute;right:0;width:104px;font-size:15px;font-weight:500;line-height:1.15;transform:translateY(-50%)}
 .scrub{position:absolute;left:0;right:0;bottom:0;display:flex;gap:18px;align-items:center}
 .scrub .btn{min-height:44px;width:118px;flex:none}
-@media(max-width:760px){#hero{grid-template-columns:minmax(0,1fr)}#rig{height:min(138vw,640px);margin-top:12px}}
+@media(max-width:760px){#hero{grid-template-columns:minmax(0,1fr)}#rig{height:min(calc((92vw - 118px)*1.25 + 84px),660px);margin-top:12px}}
 
 input[type=range]{appearance:none;-webkit-appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat;color:inherit;cursor:pointer}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:28px;border-radius:3px;background:var(--red);border:2px solid #fff}
@@ -57,7 +57,7 @@ input[type=range]::-moz-range-thumb{width:13px;height:25px;border-radius:3px;bac
 #grid button:focus-visible{outline-offset:-5px}
 #grid span{position:absolute;left:0;top:0;padding:clamp(12px,1.6vw,24px);font-size:15px;line-height:1.35}#grid b{display:block;font:600 clamp(18px,1.7vw,23px)/1.2 "Barlow Semi Condensed",sans-serif;margin-bottom:3px}
 #grid i{position:absolute;right:16px;bottom:14px;font-style:normal;font-weight:600;font-size:15px;text-decoration:underline;text-underline-offset:4px;opacity:0}#grid button:hover i,#grid button:focus-visible i{opacity:1}
-@media(max-width:760px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}#grid button:first-child:nth-last-child(odd){grid-column:1/-1}#grid span{font-size:13px}}
+@media(max-width:760px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}#grid button:first-child:nth-last-child(odd){grid-column:1/-1}#grid button{display:flex;flex-direction:column;justify-content:flex-start;aspect-ratio:auto;background:var(--studio)}#grid img{height:auto;aspect-ratio:1/1}#grid span{position:static;display:block;font-size:14px}#grid i{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#grid img{transition:none}}
 
 .draw{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.5fr);gap:32px 56px;align-items:center}
@@ -240,7 +240,7 @@ const ISLER=[
   ['saksi','Burgulu saksı','Ø124 × 96 mm','PETG',1],
   ['kedi','Kedi biblosu','76 × 79 × 123 mm','PLA',1],
   ['ayi','Ayı biblosu','56 × 132 × 77 mm','PLA',1]];
-const ANCH={"0":{"base":[0.7154,0.6624],"ring":[0.7171,0.5784],"planet":[0.6727,0.5785],"sun":[0.509,0.5189],"carrier":[0.6348,0.5548],"cover":[0.7191,0.5289],"bolt":[0.6365,0.5427]},"12":{"base":[0.6264,0.8086],"ring":[0.6301,0.6874],"planet":[0.5035,0.6157],"sun":[0.5056,0.5118],"carrier":[0.5833,0.49],"cover":[0.6387,0.35],"bolt":[0.5868,0.2544]}};
+const ANCH={"0":{"base":[0.7195,0.6539],"ring":[0.7214,0.5744],"planet":[0.6762,0.5745],"sun":[0.5092,0.518],"carrier":[0.6374,0.552],"cover":[0.7233,0.5274],"bolt":[0.6388,0.5404]},"1":{"base":[0.7178,0.6595],"ring":[0.7198,0.5782],"planet":[0.6758,0.5751],"sun":[0.5092,0.5179],"carrier":[0.6365,0.5503],"cover":[0.7221,0.5224],"bolt":[0.6381,0.5322]},"2":{"base":[0.7133,0.6744],"ring":[0.7156,0.5885],"planet":[0.6744,0.5768],"sun":[0.509,0.5176],"carrier":[0.6343,0.5459],"cover":[0.7189,0.5086],"bolt":[0.6362,0.5101]},"3":{"base":[0.7068,0.6957],"ring":[0.7095,0.6032],"planet":[0.6722,0.5791],"sun":[0.5088,0.5171],"carrier":[0.631,0.5395],"cover":[0.7141,0.4885],"bolt":[0.6334,0.4779]},"4":{"base":[0.6992,0.7207],"ring":[0.7023,0.6206],"planet":[0.6692,0.5817],"sun":[0.5085,0.5166],"carrier":[0.6271,0.5319],"cover":[0.7084,0.4646],"bolt":[0.6301,0.4393]},"5":{"base":[0.6913,0.747],"ring":[0.6947,0.6389],"planet":[0.6654,0.5845],"sun":[0.5082,0.5161],"carrier":[0.6229,0.5239],"cover":[0.7023,0.439],"bolt":[0.6265,0.3977]},"6":{"base":[0.6835,0.7726],"ring":[0.6873,0.6569],"planet":[0.4735,0.6116],"sun":[0.508,0.5155],"carrier":[0.6188,0.5159],"cover":[0.6962,0.4134],"bolt":[0.6229,0.3562]},"7":{"base":[0.6763,0.7963],"ring":[0.6804,0.6736],"planet":[0.4813,0.6182],"sun":[0.5077,0.515],"carrier":[0.615,0.5084],"cover":[0.6904,0.3893],"bolt":[0.6195,0.3169]},"8":{"base":[0.6701,0.8169],"ring":[0.6744,0.6882],"planet":[0.4887,0.6239],"sun":[0.5075,0.5146],"carrier":[0.6116,0.5017],"cover":[0.6853,0.3678],"bolt":[0.6164,0.2818]},"9":{"base":[0.6649,0.834],"ring":[0.6694,0.7003],"planet":[0.495,0.6285],"sun":[0.5073,0.5142],"carrier":[0.6087,0.4962],"cover":[0.681,0.3498],"bolt":[0.6139,0.2523]},"10":{"base":[0.661,0.8468],"ring":[0.6656,0.7095],"planet":[0.5,0.6319],"sun":[0.5071,0.5139],"carrier":[0.6066,0.492],"cover":[0.6777,0.3361],"bolt":[0.6119,0.2297]},"11":{"base":[0.6585,0.855],"ring":[0.6632,0.7153],"planet":[0.5032,0.634],"sun":[0.507,0.5137],"carrier":[0.6052,0.4893],"cover":[0.6756,0.3272],"bolt":[0.6107,0.2151]},"12":{"base":[0.6577,0.8579],"ring":[0.6623,0.7174],"planet":[0.5044,0.6348],"sun":[0.507,0.5137],"carrier":[0.6047,0.4883],"cover":[0.6749,0.3241],"bolt":[0.6102,0.2099]}};
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
@@ -260,12 +260,13 @@ $('tel').textContent=AYAR.telefon;$('tel').href='tel:+'+AYAR.whatsapp;$('mail').
 const LB=[['bolt','M6 cıvata'],['cover','Kapak'],['carrier','Taşıyıcı ve çıkış mili'],['sun','Güneş dişli'],['planet','Planet dişliler'],['ring','Çember dişli'],['base','Taban']];
 $('labs').innerHTML=LB.map(l=>`<li>${l[1]}</li>`).join('');
 const cx=$('ex').getContext('2d'),FR=[];let fr=12,tm=0;
-const show=()=>{const im=FR[fr];if(!im||!im.complete||!im.naturalWidth)return;cx.clearRect(0,0,960,1200);cx.drawImage(im,0,0,960,1200);
-  const c=$('ex'),w=c.clientWidth,h=c.clientHeight,k=Math.min(w/960,h/1200),ox=(w-960*k)/2,oy=(h-1200*k)/2,R=$('rig').clientWidth-112,A=ANCH[fr];
+const show=()=>{const im=FR[fr];if(!im||!im.complete||!im.naturalWidth||!ANCH[fr])return;cx.clearRect(0,0,960,1200);cx.drawImage(im,0,0,960,1200);
+  cx.globalCompositeOperation='destination-in';for(const g of[cx.createLinearGradient(0,0,960,0),cx.createLinearGradient(0,0,0,1200)]){g.addColorStop(0,'#0000');g.addColorStop(.06,'#000');g.addColorStop(.94,'#000');g.addColorStop(1,'#0000');cx.fillStyle=g;cx.fillRect(0,0,960,1200)}cx.globalCompositeOperation='source-over';
+  const c=$('ex'),w=c.clientWidth,h=c.clientHeight,k=Math.min(w/960,h/1200),ox=(w-960*k)/2,oy=(h-1200*k)/2,R=$('rig').clientWidth-112,A=ANCH[fr],vis=i=>fr>4||i<2||i>4;
   const p=LB.map(l=>[ox+A[l[0]][0]*960*k,oy+A[l[0]][1]*1200*k]),y=p.map(q=>q[1]),gap=Math.min(46,h/8);
   for(let n=0;n<60;n++)for(let i=1;i<7;i++){const d=gap-(y[i]-y[i-1]);if(d>0){y[i]+=d/2;y[i-1]-=d/2}}
-  const sh=Math.max(0,22-y[0]);[...$('labs').children].forEach((e,i)=>e.style.top=(y[i]+=sh)+'px');
-  $('lead').innerHTML=p.map((q,i)=>`<path d="M${q[0]} ${q[1]}L${R-18} ${y[i]}H${R}" fill="none" stroke="#1a1c1d"/><circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="#d23a14"/>`).join('')};
+  const sh=Math.max(0,22-y[0]);[...$('labs').children].forEach((e,i)=>{e.style.top=(y[i]+=sh)+'px';e.style.visibility=vis(i)?'':'hidden'});
+  $('lead').innerHTML=p.map((q,i)=>!vis(i)?'':`<path d="M${q[0]} ${q[1]}L${R-18} ${y[i]}H${R}" fill="none" stroke="#1a1c1d"/><circle cx="${q[0]}" cy="${q[1]}" r="3.5" fill="#d23a14"/>`).join('')};
 const setF=f=>{fr=f;$('exf').value=f;$('play').textContent=f>6?'Birleştir':'Ayır';show()};
 const im=i=>{if(!FR[i]){FR[i]=new Image();FR[i].onload=()=>{if(i===fr)show();if(i===12)for(let j=11;j>=0;j--)im(j)};FR[i].src=`img/h${String(i).padStart(2,'0')}.webp`}};im(12);
 $('exf').oninput=e=>{clearInterval(tm);setF(+e.target.value)};
