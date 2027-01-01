@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Katman 3D tasarım ve baskı</title>
+<title>Formea 3D tasarım ve baskı</title>
 <meta name="claude:search" content="Türkçe 3D tasarım ve 3D baskı firması sitesi, iki bölümlü. Endüstriyel bölümde sökülüp birleşen redüktör, mekanik parça örnekleri ve STL fiyat hesaplayıcı var. Hediyelik bölümünde ziyaretçi isimli anahtarlığını canlı tasarlar, figürleri dokunarak boyar, biblo ve hediyelere bakar, ürünleri sepete ekleyip sipariş formunu doldurur ve WhatsApp mesajı olarak gönderir. 3D printing shop site with cart and order page, name keychain designer, figurine painter and STL quote tool.">
 <meta name="description" content="Endüstriyel 3D tasarım ve baskı, isimli anahtarlık, biblo ve boyanabilir figür. Tersine mühendislik, 3D baskı ve küçük seri üretim. STL dosyanı yükle, tahmini fiyatı hemen gör.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Barlow:wght@400;500;600&family=Baloo+2:wght@600;700&display=swap">
@@ -171,7 +171,7 @@ footer .il a{color:inherit}footer .il b{font-size:18px}footer nav{display:flex;f
 </style></head><body data-v="end">
 
 <header id="hd">
-  <a class="logo" href="#top" id="top"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 26 8 14 14 2 8Z" fill="#d23a14"/><path d="M2 14l12 6 12-6M2 20l12 6 12-6" fill="none" stroke="#1a1c1d" stroke-width="2.6"/></svg>Katman</a>
+  <a class="logo" href="#top" id="top"><svg viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 26 8 14 14 2 8Z" fill="#d23a14"/><path d="M2 14l12 6 12-6M2 20l12 6 12-6" fill="none" stroke="#1a1c1d" stroke-width="2.6"/></svg>Formea</a>
   <div class="sw2" role="navigation" aria-label="Bölüm"><a href="#endustriyel" data-t="end" aria-current="page">Endüstriyel</a><a href="#hediyelik" data-t="hed">Hediyelik</a></div>
   <nav aria-label="Sayfa menüsü" id="ne"><a href="#isler">Örnekler</a><a href="#hizmetler">Hizmetler</a><a href="#fiyat">Fiyat hesapla</a><a href="#teklif">Teklif al</a></nav>
   <nav aria-label="Sayfa menüsü" id="nh" hidden><a href="#tasarla">Anahtarlık tasarla</a><a href="#figurler">Ürünler</a><a href="#boya">Figür boya</a><a href="#teklif">Özel istek</a></nav>
@@ -376,7 +376,7 @@ footer .il a{color:inherit}footer .il b{font-size:18px}footer nav{display:flex;f
     <div class="w" id="sent" role="status"></div>
   </form>
 </section>
-<footer><span class="logo">Katman</span><span>Endüstriyel tasarım, 3D üretim ve kişiye özel hediyelik</span><div class="il"><b>İletişim</b><div id="ftel"></div><div>E-posta: <a id="fmail"></a></div></div><nav aria-label="Yasal"><a href="#iletisim">İletişim ve satıcı bilgileri</a><a href="#iade">Teslimat, iade ve cayma</a><a href="#sozlesme">Mesafeli satış sözleşmesi</a><a href="#kvkk">KVKK aydınlatma</a><a href="#cerez">Çerezler</a></nav><span>Görseller bilgisayar render’ıdır. Fiyatlara tüm vergiler dahildir.</span></footer>
+<footer><span class="logo">Formea</span><span>Endüstriyel tasarım, 3D üretim ve kişiye özel hediyelik</span><div class="il"><b>İletişim</b><div id="ftel"></div><div>E-posta: <a id="fmail"></a></div></div><nav aria-label="Yasal"><a href="#iletisim">İletişim ve satıcı bilgileri</a><a href="#iade">Teslimat, iade ve cayma</a><a href="#sozlesme">Mesafeli satış sözleşmesi</a><a href="#kvkk">KVKK aydınlatma</a><a href="#cerez">Çerezler</a></nav><span>Görseller bilgisayar render’ıdır. Fiyatlara tüm vergiler dahildir.</span></footer>
 
 <script>
 // ---- KENDİ BİLGİLERİN: yalnızca burayı değiştirmen yeterli ----
@@ -612,7 +612,7 @@ $('sbel').onclick=async()=>{const t=['ÖN BİLGİLENDİRME FORMU',$('kon').inner
 $('scp').onclick=async()=>{try{await navigator.clipboard.writeText($('smsg').textContent);$('scm').textContent='Mesaj kopyalandı.'}catch{$('scm').textContent='Kopyalanamadı, metni elle seçip kopyala.'}};
 // === yasal metinler
 const eks=(t,ad)=>t?esc(t):`<span class="eks">DOLDURULACAK: ${ad}</span>`;
-const SB=[[SATICI.tacir?'Ticaret unvanı':'Ad soyad',eks(SATICI.unvan,SATICI.tacir?'ticaret unvanı':'ad soyad')],['İşletme adı','Katman'],['Adres',eks(SATICI.adres,'açık adres')],SATICI.tacir?['MERSİS no',eks(SATICI.mersis,'MERSİS no')]:['Vergi kimlik no',eks(SATICI.vergi,'vergi no')],['Telefon',esc(AYAR.telefon.join(', '))],['E-posta',eks(AYAR.eposta,'e-posta')],['KEP',eks(SATICI.kep,'KEP adresi')],['Meslek odası',eks(SATICI.oda,'meslek odası')]];
+const SB=[[SATICI.tacir?'Ticaret unvanı':'Ad soyad',eks(SATICI.unvan,SATICI.tacir?'ticaret unvanı':'ad soyad')],['İşletme adı','Formea'],['Adres',eks(SATICI.adres,'açık adres')],SATICI.tacir?['MERSİS no',eks(SATICI.mersis,'MERSİS no')]:['Vergi kimlik no',eks(SATICI.vergi,'vergi no')],['Telefon',esc(AYAR.telefon.join(', '))],['E-posta',eks(AYAR.eposta,'e-posta')],['KEP',eks(SATICI.kep,'KEP adresi')],['Meslek odası',eks(SATICI.oda,'meslek odası')]];
 const tb=a=>`<table>${a.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table>`;
 const urunTablo=s=>tb([...CART.map(x=>[`${x.q} × ${esc(x.ad)}`,`${esc(x.not||'')}<br>${x.oz?'Kişiye özel, cayma hakkı yok':'14 gün cayma hakkı var'}`,`<span style="white-space:nowrap">${tl(satir(x))}</span>`]),...(s.p?[['Hediye paketi','',tl(s.p)]]:[]),[kargoVar()?'Kargo':'Elden teslim','',s.k?tl(s.k):'Ücretsiz'],['Ödenecek toplam','Tüm vergiler dahil',`<b>${tl(s.t)}</b>`]]);
 const CAYMA=()=>`<p>Tüketici, ürünü teslim aldığı günden itibaren <b>14 gün içinde</b> gerekçe göstermeden ve cezai şart ödemeden cayabilir. Ürün teslim edilmeden önce de cayabilir. Bunun için cayma formunu ya da açık bir cayma beyanını ${eks(AYAR.eposta,'e-posta')} adresine veya satıcının açık adresine göndermesi yeterlidir.</p>
