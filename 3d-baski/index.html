@@ -147,9 +147,8 @@ body[data-v=hed] .btn{border-radius:99px}body[data-v=hed] .btn:not(.alt):hover{b
 .lg{font:400 17px/1.6 Barlow,sans-serif;overflow-wrap:anywhere}.lg h3{font-size:20px;margin:24px 0 6px}.lg p,.lg ul,.lg ol{margin:0 0 12px;max-width:none}.lg ul,.lg ol{padding-left:22px}.lg table{width:100%;border-collapse:collapse;margin:0 0 14px}.lg td{padding:8px 12px 8px 0;border-top:1px solid var(--line);vertical-align:top}.lg td:last-child{padding-right:0}.lg td:first-child{font-weight:600}
 @media(max-width:600px){.lg tr{display:block;border-top:1px solid var(--line);padding:9px 0}.lg td{display:block;border:0;padding:0}.lg td:empty{display:none}}
 .eks{background:#ffe08a;color:#3a2600;border-radius:4px;padding:1px 7px;font-weight:600}
-#taslak{background:#ffe08a;color:#3a2600;padding:12px var(--g);font:500 16px/1.45 Barlow,sans-serif}
 #kontrol{display:grid;gap:22px;max-width:820px}#kontrol .box{max-height:460px;overflow:auto;border:1.5px solid currentColor;border-radius:14px;padding:6px 22px 16px}body[data-v=end] #kontrol .box{border-radius:6px}#kontrol label.ck{display:flex;gap:12px;align-items:flex-start;font-size:17px;line-height:1.45;cursor:pointer;padding:6px 0}#kontrol .ck input{width:24px;height:24px;margin:0;flex:none;accent-color:var(--red)}#kontrol .ck a{color:inherit}
-footer .il{display:grid;gap:4px;width:100%;line-height:1.5}footer .il b{font-size:18px}footer nav{display:flex;flex-wrap:wrap;gap:2px 22px;width:100%}footer nav a{color:inherit;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
+footer .il{display:grid;gap:4px;width:100%;line-height:1.5}footer .il a{color:inherit}footer .il b{font-size:18px}footer nav{display:flex;flex-wrap:wrap;gap:2px 22px;width:100%}footer nav a{color:inherit;min-height:44px;display:inline-flex;align-items:center;text-underline-offset:4px}
 /* === sepet ve sipariş === */
 #cartb{gap:8px}#cartb b{min-width:24px;height:24px;border-radius:99px;background:#fff;color:var(--red);font:700 14px/24px Barlow,sans-serif;text-align:center;padding:0 6px}
 #shop .add{display:inline-block;margin-top:8px;padding:7px 16px;border-radius:99px;background:var(--red);color:#fff;font-weight:600;font-size:15px}#shop button:hover .add{background:#a5143a}
@@ -319,7 +318,7 @@ footer .il{display:grid;gap:4px;width:100%;line-height:1.5}footer .il b{font-siz
     <div><h3>Öğretmene ve mezuna</h3><p>Masa isimliği, sınıfça imzalı plaket, branşına uygun figür.</p></div>
     <div><h3>Firmana</h3><p>Logolu anahtarlık, masa figürü ve etkinlik hediyesi.</p></div>
   </div>
-  <p class="tiny">Fiyatlar örnektir. Telifli çizgi film ve oyun karakterlerini lisanssız basmıyoruz.</p>
+  <p class="tiny">Telifli çizgi film ve oyun karakterlerini lisanssız basmıyoruz.</p>
 </section>
 <dialog id="dlg" aria-labelledby="dt"><form id="df" novalidate></form></dialog>
 </main>
@@ -367,7 +366,7 @@ footer .il{display:grid;gap:4px;width:100%;line-height:1.5}footer .il b{font-siz
 <div id="toast" role="status" hidden><span id="tt"></span><a href="#sepet">Sepete git</a></div>
 
 <section class="band studio two" id="teklif">
-  <div class="info"><h2 id="th">Projeni anlat</h2><p>Formu doldur, mesajın hazırlansın. WhatsApp’tan gönderirken dosyanı ya da fotoğrafını da ekleyebilirsin.</p><p>Telefon: <a id="tel"></a><br>E-posta: <a id="mail"></a></p></div>
+  <div class="info"><h2 id="th">Projeni anlat</h2><p>Formu doldur, mesajın hazırlansın. WhatsApp’tan gönderirken dosyanı ya da fotoğrafını da ekleyebilirsin.</p><p>WhatsApp: <a id="tel"></a><br>E-posta: <a id="mail"></a></p></div>
   <form id="f">
     <label for="ad">Adın<input id="ad" name="ad" autocomplete="name" required></label>
     <label for="sehir">Firma ya da şehir<input id="sehir" name="sehir"></label>
@@ -376,14 +375,18 @@ footer .il{display:grid;gap:4px;width:100%;line-height:1.5}footer .il b{font-siz
     <div class="w" id="sent" role="status"></div>
   </form>
 </section>
-<div id="taslak" hidden></div>
-<footer><span class="logo">Katman</span><span>Endüstriyel tasarım, 3D üretim ve kişiye özel hediyelik</span><div class="il"><b>İletişim</b><div id="fil"></div></div><nav aria-label="Yasal"><a href="#iletisim">Satıcı bilgileri</a><a href="#iade">Teslimat, iade ve cayma</a><a href="#sozlesme">Mesafeli satış sözleşmesi</a><a href="#kvkk">KVKK aydınlatma</a><a href="#cerez">Çerezler</a></nav><span>Görseller bilgisayar render’ıdır. Fiyatlara tüm vergiler dahildir.</span></footer>
+<footer><span class="logo">Katman</span><span>Endüstriyel tasarım, 3D üretim ve kişiye özel hediyelik</span><div class="il"><b>İletişim</b><div>WhatsApp: <a id="ftel"></a></div><div>E-posta: <a id="fmail"></a></div></div><nav aria-label="Yasal"><a href="#iletisim">İletişim ve satıcı bilgileri</a><a href="#iade">Teslimat, iade ve cayma</a><a href="#sozlesme">Mesafeli satış sözleşmesi</a><a href="#kvkk">KVKK aydınlatma</a><a href="#cerez">Çerezler</a></nav><span>Görseller bilgisayar render’ıdır. Fiyatlara tüm vergiler dahildir.</span></footer>
 
 <script>
 // ---- KENDİ BİLGİLERİN: yalnızca burayı değiştirmen yeterli ----
 const AYAR={
-  telefon:'0555 555 55 55', whatsapp:'905555555555', eposta:'merhaba@katman.example',
+  telefon:'',          // görünen numara, örn. '0532 123 45 67'
+  whatsapp:'',         // aynı numara başında 90 ile, boşluksuz: '905321234567'
+  eposta:'',
   tabla:[256,256,256],          // en büyük baskı ölçüsü, mm
+  filament:550,                 // ₺, 1 kg PLA alış fiyatı. Değiştirince bütün fiyatlar yeniden hesaplanır
+  fire:1.1, kar:2,              // fire payı (%10) ve malzemeye konan çarpan
+  iscilik:250,                  // ₺, bir saatlik el emeği (boyama, temizleme, çizim)
   hazirlik:75, saat:22,         // ₺ sipariş başı, ₺ makine saati
   indirim:[[50,.8],[20,.87],[10,.93]] // adet, fiyat çarpanı
 };
@@ -399,15 +402,15 @@ const SATICI={
   iadeKargo:'',       // iadede kullanılacak anlaşmalı kargo; iade ücretini satıcı öder
   hakem:'2027 yılı için 237.000 TL' // tüketici hakem heyeti sınırı, her yıl güncellenir
 };
-// ad, yoğunluk g/cm³, ₺/gram, çekme MPa, sıcaklık °C, açıklama
+// ad, yoğunluk g/cm³, alış fiyatı PLA'nın kaç katı (PLA dışındakiler tahmin), çekme MPa, sıcaklık °C, açıklama
 const MALZEME=[
-  ['PLA',1.24,2,50,55,'Dekor, biblo, maket ve ölçü prototipi. Sıcakta bırakılmaz.'],
-  ['PETG',1.27,2.4,45,70,'Kutu, aparat, sıvıyla temas eden genel amaçlı parça.'],
-  ['ASA',1.07,3,42,95,'Dış mekân ve araç parçası. Güneşe dayanıklı.'],
-  ['PC',1.2,4.5,60,110,'Darbeye ve ısıya dayanan muhafaza, taşıyıcı parça.'],
-  ['PA-CF',1.15,9,90,150,'Karbon katkılı naylon. Fikstür, braket, dişli gövdesi.'],
-  ['TPU',1.21,3.4,35,60,'Conta, takoz, tutucu parmağı. Lastik gibi esner.'],
-  ['Reçine',1.15,6,55,55,'İnce detaylı küçük parça ve figür. Darbede kırılgan.']];
+  ['PLA',1.24,1,50,55,'Dekor, biblo, maket ve ölçü prototipi. Sıcakta bırakılmaz.'],
+  ['PETG',1.27,1.2,45,70,'Kutu, aparat, sıvıyla temas eden genel amaçlı parça.'],
+  ['ASA',1.07,1.5,42,95,'Dış mekân ve araç parçası. Güneşe dayanıklı.'],
+  ['PC',1.2,2.25,60,110,'Darbeye ve ısıya dayanan muhafaza, taşıyıcı parça.'],
+  ['PA-CF',1.15,4.5,90,150,'Karbon katkılı naylon. Fikstür, braket, dişli gövdesi.'],
+  ['TPU',1.21,1.7,35,60,'Conta, takoz, tutucu parmağı. Lastik gibi esner.'],
+  ['Reçine',1.15,3,55,55,'İnce detaylı küçük parça ve figür. Darbede kırılgan.']];
 // kimlik, ad, ölçü, malzeme
 const ISLER=[
   ['cark','Pompa çarkı','Ø116 × 30 mm','PA-CF'],
@@ -416,38 +419,43 @@ const ISLER=[
   ['braket','Rulman yataklı braket','110 × 70 × 84 mm','PA-CF'],
   ['kutu','Elektronik cihaz kutusu','160 × 86 × 42 mm','ASA'],
   ['flans','Boru flanşı','Ø120 × 40 mm','PETG']];
+const GRAM=AYAR.filament/1000*AYAR.fire*AYAR.kar; // ₺, PLA gram satış fiyatı
+for(const m of MALZEME)m[2]*=GRAM;
+// gram, baskı saati, hazır malzeme ₺ (boya, halka, ışık), el emeği dakikası -> satış fiyatı, 10 ₺'ye yuvarlı
+const F=(g,saat,ek,dk)=>Math.round((g*GRAM+saat*AYAR.saat+ek+dk/60*AYAR.iscilik)/10)*10;
 // sipariş ayarları, ₺
 const SIPARIS={kargo:90, bedava:1500, paket:40, sure:'3–5 iş günü', odeme:['Havale / EFT','Kapıda ödeme','Elden']};
 // hediyelik fiyatları, ₺
-const ANAHTARLIK={taban:50,mm:.8}, FIGUR={set:320,boyali:480};
-const FOTO={set:340,boyali:460,biblo:1200}; // fotoğraftan: boyasız kabartma + set, renkli kabartma, 3D biblo
+const ANAHTARLIK={taban:45,mm:.6}; // taban: işçilik ve halka, mm: boy başına baskı
+const FIGUR={set:F(70,3,100,15),boyali:F(70,3,30,75)};
+const FOTO={set:F(65,3.5,100,25),boyali:F(65,4,30,70),biblo:F(70,3,30,270)}; // fotoğraftan: boyasız kabartma + set, renkli kabartma, 3D biblo
 const FIG=[['kedi','Kedi'],['dino','Dinozor'],['astronot','Astronot'],['tavsan','Tavşan'],['cuce','Cüce'],['baykus','Baykuş']];
 // kimlik, ad, açıklama, ₺, tür (1 biblo, 2 kişiye özel, 3 ev ve masa), not
 const HEDIYE=[
-  ['aile','Altılı figür ailesi','Hepsi boyalı, 9–10 cm',2450,1],
-  ['anahtar','İsimli anahtarlık','İstediğin isim, yazı ve renk',102,2,'kendin tasarla'],
-  ['pati','Evcil hayvan künyesi','Kemik, kalp ya da pati',110,2],
-  ['isimlik','Masa isimliği','El yazısı isim, 18 cm',260,2],
-  ['kalp','Kalp plaket','İki isim ve tarih',340,2],
-  ['ay','Ay gece lambası','Sıcak ışık, ahşap ayak',620,3],
-  ['boya','Kendin boya seti','Figür, 6 boya ve fırça',320,1,'figürünü seç'],
-  ['kedi','Kedi','Boya seti ya da boyalı',320,1,'renklerini dene'],
-  ['dino','Dinozor','Boya seti ya da boyalı',320,1,'renklerini dene'],
-  ['astronot','Astronot','Boya seti ya da boyalı',320,1,'renklerini dene'],
-  ['tavsan','Havuçlu tavşan','Boya seti ya da boyalı',320,1,'renklerini dene'],
-  ['cuce','Bahçe cücesi','Boya seti ya da boyalı',320,1,'renklerini dene'],
-  ['baykus','Baykuş','Boya seti ya da boyalı',320,1,'renklerini dene'],
-  ['ayi','Çokgen ayı','Beyaz, 13 cm',220,1],
-  ['saksi','Burgulu saksı','Ø12 cm, renk seçenekli',190,3]];
+  ['aile','Altılı figür ailesi','Hepsi boyalı, 9–10 cm',Math.round(FIGUR.boyali*6*.85/50)*50,1],
+  ['anahtar','İsimli anahtarlık','İstediğin isim, yazı ve renk',ANAHTARLIK.taban+ANAHTARLIK.mm*65,2,'kendin tasarla'],
+  ['pati','Evcil hayvan künyesi','Kemik, kalp ya da pati',F(8,.6,5,15),2],
+  ['isimlik','Masa isimliği','El yazısı isim, 18 cm',F(60,3,0,25),2],
+  ['kalp','Kalp plaket','İki isim ve tarih',F(80,4,0,30),2],
+  ['ay','Ay gece lambası','Sıcak ışık, ahşap ayak',F(110,10,150,30),3],
+  ['boya','Kendin boya seti','Figür, 6 boya ve fırça',FIGUR.set,1,'figürünü seç'],
+  ['kedi','Kedi','Boya seti ya da boyalı',FIGUR.set,1,'renklerini dene'],
+  ['dino','Dinozor','Boya seti ya da boyalı',FIGUR.set,1,'renklerini dene'],
+  ['astronot','Astronot','Boya seti ya da boyalı',FIGUR.set,1,'renklerini dene'],
+  ['tavsan','Havuçlu tavşan','Boya seti ya da boyalı',FIGUR.set,1,'renklerini dene'],
+  ['cuce','Bahçe cücesi','Boya seti ya da boyalı',FIGUR.set,1,'renklerini dene'],
+  ['baykus','Baykuş','Boya seti ya da boyalı',FIGUR.set,1,'renklerini dene'],
+  ['ayi','Çokgen ayı','Beyaz, 13 cm',F(70,3.5,0,10),1],
+  ['saksi','Burgulu saksı','Ø12 cm, renk seçenekli',F(110,5,0,8),3]];
 // ürün seçenekleri. m: yazı alanı [ad, en çok harf], r: renk seçimi [ad, başlangıç], s: seçenek [ad, [[değer, ek ₺]]]
 const BOYALI=['s','Nasıl gelsin?',[['Boyasız, boya seti dahil',0],['Boyalı ve vernikli',FIGUR.boyali-FIGUR.set]]];
 const SECENEK={
   pati:[['m','Üzerindeki isim',12],['s','Şekil',[['Kemik',0],['Kalp',0],['Pati',0]]],['r','Renk',2]],
   isimlik:[['m','İsim',12],['r','Harf rengi',0],['r','Taban rengi',10]],
   kalp:[['m','İsimler',22],['m','Tarih',12],['r','Kalp rengi',2]],
-  ay:[['s','Boy',[['12 cm',0],['18 cm',260]]]],
+  ay:[['s','Boy',[['12 cm',0],['18 cm',F(240,20,180,30)-F(110,10,150,30)]]]],
   boya:[['s','Figür',FIG.map(f=>[f[1],0])]],
-  ayi:[['r','Renk',0]], saksi:[['s','Boy',[['Ø12 cm',0],['Ø16 cm',90]]],['r','Renk',4]], aile:[],
+  ayi:[['r','Renk',0]], saksi:[['s','Boy',[['Ø12 cm',0],['Ø16 cm',F(190,8.5,0,8)-F(110,5,0,8)]]],['r','Renk',4]], aile:[],
   ...Object.fromEntries(FIG.map(f=>[f[0],[BOYALI]]))};
 const ANCH={"0":{"base":[0.7195,0.6539],"ring":[0.7214,0.5744],"planet":[0.6762,0.5745],"sun":[0.5092,0.518],"carrier":[0.6374,0.552],"cover":[0.7233,0.5274],"bolt":[0.6388,0.5404]},"1":{"base":[0.7178,0.6595],"ring":[0.7198,0.5782],"planet":[0.6758,0.5751],"sun":[0.5092,0.5179],"carrier":[0.6365,0.5503],"cover":[0.7221,0.5224],"bolt":[0.6381,0.5322]},"2":{"base":[0.7133,0.6744],"ring":[0.7156,0.5885],"planet":[0.6744,0.5768],"sun":[0.509,0.5176],"carrier":[0.6343,0.5459],"cover":[0.7189,0.5086],"bolt":[0.6362,0.5101]},"3":{"base":[0.7068,0.6957],"ring":[0.7095,0.6032],"planet":[0.6722,0.5791],"sun":[0.5088,0.5171],"carrier":[0.631,0.5395],"cover":[0.7141,0.4885],"bolt":[0.6334,0.4779]},"4":{"base":[0.6992,0.7207],"ring":[0.7023,0.6206],"planet":[0.6692,0.5817],"sun":[0.5085,0.5166],"carrier":[0.6271,0.5319],"cover":[0.7084,0.4646],"bolt":[0.6301,0.4393]},"5":{"base":[0.6913,0.747],"ring":[0.6947,0.6389],"planet":[0.6654,0.5845],"sun":[0.5082,0.5161],"carrier":[0.6229,0.5239],"cover":[0.7023,0.439],"bolt":[0.6265,0.3977]},"6":{"base":[0.6835,0.7726],"ring":[0.6873,0.6569],"planet":[0.4735,0.6116],"sun":[0.508,0.5155],"carrier":[0.6188,0.5159],"cover":[0.6962,0.4134],"bolt":[0.6229,0.3562]},"7":{"base":[0.6763,0.7963],"ring":[0.6804,0.6736],"planet":[0.4813,0.6182],"sun":[0.5077,0.515],"carrier":[0.615,0.5084],"cover":[0.6904,0.3893],"bolt":[0.6195,0.3169]},"8":{"base":[0.6701,0.8169],"ring":[0.6744,0.6882],"planet":[0.4887,0.6239],"sun":[0.5075,0.5146],"carrier":[0.6116,0.5017],"cover":[0.6853,0.3678],"bolt":[0.6164,0.2818]},"9":{"base":[0.6649,0.834],"ring":[0.6694,0.7003],"planet":[0.495,0.6285],"sun":[0.5073,0.5142],"carrier":[0.6087,0.4962],"cover":[0.681,0.3498],"bolt":[0.6139,0.2523]},"10":{"base":[0.661,0.8468],"ring":[0.6656,0.7095],"planet":[0.5,0.6319],"sun":[0.5071,0.5139],"carrier":[0.6066,0.492],"cover":[0.6777,0.3361],"bolt":[0.6119,0.2297]},"11":{"base":[0.6585,0.855],"ring":[0.6632,0.7153],"planet":[0.5032,0.634],"sun":[0.507,0.5137],"carrier":[0.6052,0.4893],"cover":[0.6756,0.3272],"bolt":[0.6107,0.2151]},"12":{"base":[0.6577,0.8579],"ring":[0.6623,0.7174],"planet":[0.5044,0.6348],"sun":[0.507,0.5137],"carrier":[0.6047,0.4883],"cover":[0.6749,0.3241],"bolt":[0.6102,0.2099]}};
 </script>
@@ -463,7 +471,8 @@ radios('mat','mt',MALZEME.map(m=>m[0]),1);
 const Q=[['0,28 mm hızlı',11],['0,20 mm standart',8],['0,12 mm ince',4.5]];radios('qual','ql',Q.map(q=>q[0]),1);
 $('mats').innerHTML=MALZEME.map(m=>`<div class="mat"><h3>${m[0]}</h3><div><div class="bar"><span>Çekme</span><i style="--w:${m[3]/100}"></i><b>${m[3]} MPa</b></div><div class="bar h"><span>Sıcaklık</span><i style="--w:${m[4]/160}"></i><b>${m[4]} °C</b></div></div><p>${m[5]}</p></div>`).join('');
 $('bedtxt').textContent=`Tek parçada ${AYAR.tabla.join(' × ')} mm. Daha büyük işleri geçmeli parçalara böler, basıp birleştiririz.`;
-$('tel').textContent=AYAR.telefon;$('tel').href='tel:+'+AYAR.whatsapp;$('mail').textContent=AYAR.eposta;$('mail').href='mailto:'+AYAR.eposta;
+const WA=window.WA=AYAR.whatsapp?'https://wa.me/'+AYAR.whatsapp:'https://wa.me/';
+for(const[i,v,h]of[['tel',AYAR.telefon,WA],['ftel',AYAR.telefon,WA],['mail',AYAR.eposta,'mailto:'+AYAR.eposta],['fmail',AYAR.eposta,'mailto:'+AYAR.eposta]]){$(i).textContent=v||'yakında eklenecek';if(v)$(i).href=h}
 
 // === açılış: montaj kareleri ve etiketler
 const LB=[['bolt','M6 cıvata'],['cover','Kapak'],['carrier','Taşıyıcı ve çıkış mili'],['sun','Güneş dişli'],['planet','Planet dişliler'],['ring','Çember dişli'],['base','Taban']];
@@ -548,7 +557,7 @@ $('grid').onclick=e=>{const b=e.target.closest('button');if(b)openPart(b.dataset
 
 // === teklif mesajı
 $('f').onsubmit=async e=>{e.preventDefault();const s=$('sehir').value.trim(),m=`Merhaba, ben ${$('ad').value.trim()}${s?' ('+s+')':''}.\n${$('is').value.trim()}`;
-  $('wa').href=`https://wa.me/${AYAR.whatsapp}?text=${encodeURIComponent(m)}`;$('wa').hidden=false;
+  $('wa').href=`${window.WA}?text=${encodeURIComponent(m)}`;$('wa').hidden=false;
   try{await navigator.clipboard.writeText(m);$('sent').textContent='Mesajın hazır ve kopyalandı. WhatsApp’ta aç ya da e-postaya yapıştır.'}catch{$('sent').textContent='Mesajın hazır. Göndermek için WhatsApp’ta aç.'}};
 $('f').oninput=()=>{$('wa').hidden=true;$('sent').textContent=''};
 }
@@ -596,15 +605,15 @@ $('kok').onclick=()=>{if(['k1','k2','k3'].some(i=>!$(i).closest('label').hidden&
   const v=i=>$(i).value.trim(),tel=v('otel').replace(/\D/g,'').replace(/^(90|0)/,'');
   const d=new Date(),no='K'+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+Math.random().toString(36).slice(2,6).toUpperCase(),s=topla();
   const m=[`Sipariş ${no}`,'',...CART.map(x=>`• ${x.q} × ${x.ad}${x.not?' ('+x.not+')':''}: ${tl(satir(x))}${x.dosya?' [STL dosyası eklenecek]':''}${x.foto?' [fotoğraf eklenecek]':''}${x.oz?' [kişiye özel]':''}`),'',...(s.p?[`Hediye paketi: ${tl(s.p)}`]:[]),`${kargoVar()?'Kargo':'Elden teslim'}: ${s.k?tl(s.k):'ücretsiz'}`,`Toplam: ${tl(s.t)}`,`Ödeme: ${SIPARIS.odeme[val('oo')]}`,'',`${v('oad')}, 0${tel}`,...(kargoVar()?[`${v('oadr')}, ${v('oilce')} / ${v('oil')}`]:[]),...(v('onot')?[`Not: ${v('onot')}`]:[]),'',`Ön bilgilendirme formunu ve mesafeli satış sözleşmesini ${d.toLocaleString('tr-TR',{dateStyle:'short',timeStyle:'short'})} tarihinde okuyup onayladım.`].join('\n');
-  $('sno').textContent=`Sipariş numaran ${no}. Aşağıdaki mesajı WhatsApp’tan gönderdiğinde siparişin bize ulaşır. Siparişi aldığımızı, ödeme bilgisini ve sözleşmenin bir kopyasını aynı yazışmadan göndeririz.${CART.some(x=>x.foto||x.dosya)?' Fotoğraf ve STL dosyalarını da aynı yazışmaya ekle.':''}`;$('smsg').textContent=m;$('swa').href=`https://wa.me/${AYAR.whatsapp}?text=${encodeURIComponent(m)}`;$('scm').textContent='';$('kontrol').hidden=true;$('sson').hidden=false;ciz();scrollTo(0,0)};
+  $('sno').textContent=`Sipariş numaran ${no}. Aşağıdaki mesajı WhatsApp’tan gönderdiğinde siparişin bize ulaşır. Siparişi aldığımızı, ödeme bilgisini ve sözleşmenin bir kopyasını aynı yazışmadan göndeririz.${CART.some(x=>x.foto||x.dosya)?' Fotoğraf ve STL dosyalarını da aynı yazışmaya ekle.':''}`;$('smsg').textContent=m;$('swa').href=`${window.WA}?text=${encodeURIComponent(m)}`;$('scm').textContent='';$('kontrol').hidden=true;$('sson').hidden=false;ciz();scrollTo(0,0)};
 $('sbel').onclick=async()=>{const t=['ÖN BİLGİLENDİRME FORMU',$('kon').innerText,'MESAFELİ SATIŞ SÖZLEŞMESİ',$('ksoz').innerText,$('smsg').textContent].join('\n\n');try{await navigator.clipboard.writeText(t);$('scm').textContent='Sözleşme ve form kopyalandı.'}catch{$('scm').textContent='Kopyalanamadı. Metinlere sayfanın altındaki yasal bağlantılardan ulaşabilirsin.'}};
 $('scp').onclick=async()=>{try{await navigator.clipboard.writeText($('smsg').textContent);$('scm').textContent='Mesaj kopyalandı.'}catch{$('scm').textContent='Kopyalanamadı, metni elle seçip kopyala.'}};
 // === yasal metinler
 const eks=(t,ad)=>t?esc(t):`<span class="eks">DOLDURULACAK: ${ad}</span>`;
-const SB=[[SATICI.tacir?'Ticaret unvanı':'Ad soyad',eks(SATICI.unvan,SATICI.tacir?'ticaret unvanı':'ad soyad')],['İşletme adı','Katman'],['Adres',eks(SATICI.adres,'açık adres')],SATICI.tacir?['MERSİS no',eks(SATICI.mersis,'MERSİS no')]:['Vergi kimlik no',eks(SATICI.vergi,'vergi no')],['Telefon',esc(AYAR.telefon)],['E-posta',esc(AYAR.eposta)],['KEP',eks(SATICI.kep,'KEP adresi')],['Meslek odası',eks(SATICI.oda,'meslek odası')]];
+const SB=[[SATICI.tacir?'Ticaret unvanı':'Ad soyad',eks(SATICI.unvan,SATICI.tacir?'ticaret unvanı':'ad soyad')],['İşletme adı','Katman'],['Adres',eks(SATICI.adres,'açık adres')],SATICI.tacir?['MERSİS no',eks(SATICI.mersis,'MERSİS no')]:['Vergi kimlik no',eks(SATICI.vergi,'vergi no')],['Telefon',eks(AYAR.telefon,'telefon')],['E-posta',eks(AYAR.eposta,'e-posta')],['KEP',eks(SATICI.kep,'KEP adresi')],['Meslek odası',eks(SATICI.oda,'meslek odası')]];
 const tb=a=>`<table>${a.map(x=>`<tr>${x.map(y=>`<td>${y}</td>`).join('')}</tr>`).join('')}</table>`;
 const urunTablo=s=>tb([...CART.map(x=>[`${x.q} × ${esc(x.ad)}`,`${esc(x.not||'')}<br>${x.oz?'Kişiye özel, cayma hakkı yok':'14 gün cayma hakkı var'}`,`<span style="white-space:nowrap">${tl(satir(x))}</span>`]),...(s.p?[['Hediye paketi','',tl(s.p)]]:[]),[kargoVar()?'Kargo':'Elden teslim','',s.k?tl(s.k):'Ücretsiz'],['Ödenecek toplam','Tüm vergiler dahil',`<b>${tl(s.t)}</b>`]]);
-const CAYMA=()=>`<p>Tüketici, ürünü teslim aldığı günden itibaren <b>14 gün içinde</b> gerekçe göstermeden ve cezai şart ödemeden cayabilir. Ürün teslim edilmeden önce de cayabilir. Bunun için cayma formunu ya da açık bir cayma beyanını ${esc(AYAR.eposta)} adresine veya satıcının açık adresine göndermesi yeterlidir.</p>
+const CAYMA=()=>`<p>Tüketici, ürünü teslim aldığı günden itibaren <b>14 gün içinde</b> gerekçe göstermeden ve cezai şart ödemeden cayabilir. Ürün teslim edilmeden önce de cayabilir. Bunun için cayma formunu ya da açık bir cayma beyanını ${eks(AYAR.eposta,'e-posta')} adresine veya satıcının açık adresine göndermesi yeterlidir.</p>
 <p>Ürün, cayma bildiriminden sonra 14 gün içinde geri gönderilir. İade taşıyıcısı: ${eks(SATICI.iadeKargo,'iade kargo firması')}. Bu taşıyıcıyla gönderilen iadede kargo ücreti tüketiciden alınmaz. Taşıyıcının tüketicinin bulunduğu yerde şubesi yoksa ürün ek ücret istenmeden adresten aldırılır.</p>
 <p>Satıcı, ürün bu taşıyıcıya teslim edildikten sonra 14 gün içinde, teslimat ücreti dahil aldığı bütün ödemeyi tek seferde ve ödeme aracına uygun biçimde iade eder. Başka bir taşıyıcı kullanılırsa süre, ürün satıcıya ulaşınca başlar.</p>`;
 const ISTISNA=`<p>Tüketicinin istekleri veya kişisel ihtiyaçları doğrultusunda hazırlanan ürünlerde cayma hakkı yoktur (Mesafeli Sözleşmeler Yönetmeliği madde 15/1-b). İsim, tarih veya özel yazı taşıyan ürünler, renklerini müşterinin belirlediği boyalı figürler, müşterinin fotoğrafından yapılan ürünler ve müşterinin dosyasından üretilen parçalar bu gruptadır. Sepette her ürünün yanında cayma hakkının olup olmadığı yazar.</p>`;
@@ -613,12 +622,10 @@ const HAKEM=`<p>Tüketici, şikâyetini önce satıcıya iletebilir. Uyuşmazlı
 const TESLIM=()=>`<p>Hazırlanma süresi ${SIPARIS.sure}, kargo süresi buna eklenir. Kişiye özel hazırlanmayan ürünler sipariş ulaştıktan sonra en geç 30 gün içinde teslim edilir. Gönderim Türkiye genelinedir; kargo ücreti ${tl(SIPARIS.kargo)}, ${tl(SIPARIS.bedava)} ve üzeri siparişte ücretsizdir. Teslime kadar oluşan kayıp ve hasardan satıcı sorumludur. Süresinde teslim edilmezse tüketici sözleşmeyi feshedebilir.</p><p>Kabul edilen ödeme yolları: ${SIPARIS.odeme.join(', ')}.</p>`;
 const onBilgi=(b,s)=>`<h3>1. Satıcı</h3>${tb(SB)}<p>Şikâyetler aynı telefon ve e-posta adresine iletilir.</p><h3>2. Ürünler ve toplam fiyat</h3>${urunTablo(s)}<h3>3. Ödeme ve teslimat</h3><p>Ödeme: ${SIPARIS.odeme[val('oo')]}. Teslimat: ${esc(b.adres)}.</p>${TESLIM()}<h3>4. Cayma hakkı</h3>${CAYMA()}<h3>5. Cayma hakkının olmadığı ürünler</h3>${ISTISNA}<h3>6. Başvuru yolları</h3>${HAKEM}`;
 const sozlesme=(b,s)=>`<h3>1. Taraflar</h3><p><b>Satıcı</b></p>${tb(SB)}<p><b>Alıcı</b></p>${b?tb([['Ad soyad',esc(b.ad)],['Telefon',esc(b.tel)],['Teslimat adresi',esc(b.adres)]]):'<p>Sipariş formunda bildirilen ad, telefon ve adres.</p>'}<h3>2. Konu ve bedel</h3>${s?urunTablo(s):'<p>Sipariş özetinde nitelikleri, adedi ve tüm vergiler dahil fiyatı yazan ürünler.</p>'}<p>Ön bilgilendirme formu bu sözleşmenin ayrılmaz parçasıdır. Sözleşme, satıcı siparişi aldığını bildirince kurulur.</p><h3>3. Teslimat ve ödeme</h3>${TESLIM()}<h3>4. Cayma hakkı</h3>${CAYMA()}${ISTISNA}<h3>5. Ayıplı ürün</h3>${AYIP}<h3>6. Uyuşmazlık</h3>${HAKEM}<h3>7. Saklama</h3><p>Sözleşmenin bir kopyası alıcıya gönderilir. Satıcı, işleme ait bilgi ve belgeleri üç yıl saklar.</p>`;
-{const E=[SATICI.unvan,SATICI.adres,SATICI.tacir?SATICI.mersis:SATICI.vergi,SATICI.kep,SATICI.oda,SATICI.iadeKargo].filter(x=>!x).length;if(E){$('taslak').hidden=false;$('taslak').textContent=`Taslak site: ${E} zorunlu satıcı bilgisi eksik. Telefon, e-posta ve fiyatlar da örnek. Bunlar tamamlanmadan sipariş alma.`}}
-$('fil').innerHTML=SB.map(x=>`${x[0]}: ${x[1]}`).join('<br>');
 $('iletisim').innerHTML='<h2>Satıcı ve iletişim</h2>'+tb(SB);
-$('iade').innerHTML=`<h2>Teslimat, iade ve cayma</h2><h3>Teslimat</h3>${TESLIM()}<h3>Cayma hakkı</h3>${CAYMA()}<h3>Cayma hakkının olmadığı ürünler</h3>${ISTISNA}<h3>Ayıplı ya da hasarlı ürün</h3>${AYIP}<h3>Başvuru yolları</h3>${HAKEM}<h3>Örnek cayma formu</h3><p>Yalnızca caymak istersen doldurup gönder.</p><p>Kime: ${SB[0][1]}, ${SB[2][1]}, ${esc(AYAR.eposta)}<br>Bu formla aşağıdaki malların satışına ilişkin sözleşmeden cayma hakkımı kullandığımı beyan ederim.<br>Sipariş tarihi veya teslim tarihi:<br>Cayma hakkına konu mal:<br>Malın bedeli:<br>Tüketicinin adı ve soyadı:<br>Tüketicinin adresi:<br>Tüketicinin imzası (yalnızca kâğıtta gönderilirse):<br>Tarih:</p>`;
+$('iade').innerHTML=`<h2>Teslimat, iade ve cayma</h2><h3>Teslimat</h3>${TESLIM()}<h3>Cayma hakkı</h3>${CAYMA()}<h3>Cayma hakkının olmadığı ürünler</h3>${ISTISNA}<h3>Ayıplı ya da hasarlı ürün</h3>${AYIP}<h3>Başvuru yolları</h3>${HAKEM}<h3>Örnek cayma formu</h3><p>Yalnızca caymak istersen doldurup gönder.</p><p>Kime: ${SB[0][1]}, ${SB[2][1]}, ${eks(AYAR.eposta,'e-posta')}<br>Bu formla aşağıdaki malların satışına ilişkin sözleşmeden cayma hakkımı kullandığımı beyan ederim.<br>Sipariş tarihi veya teslim tarihi:<br>Cayma hakkına konu mal:<br>Malın bedeli:<br>Tüketicinin adı ve soyadı:<br>Tüketicinin adresi:<br>Tüketicinin imzası (yalnızca kâğıtta gönderilirse):<br>Tarih:</p>`;
 $('sozlesme').innerHTML='<h2>Mesafeli satış sözleşmesi</h2><p>Sipariş verirken bu metin senin bilgilerin ve ürünlerinle doldurulmuş olarak gösterilir.</p><h3>Sipariş adımları</h3><ul><li>Ürünü ve seçeneklerini seçip sepete ekle.</li><li>Teslimat ve ödeme yolunu gir.</li><li>Son kontrol ekranında bilgileri incele; yanlışsa geri dönüp düzelt.</li><li>Onayla ve mesajı gönder. Siparişi aldığımızı yazılı olarak bildiririz.</li></ul>'+sozlesme();
-$('kvkk').innerHTML=`<h2>KVKK aydınlatma metni</h2><p>6698 sayılı Kişisel Verilerin Korunması Kanunu madde 10 uyarınca, veri sorumlusu ${SB[0][1]} tarafından hazırlanmıştır.</p><h3>Hangi veriler, ne için</h3>${tb([['Ad soyad, telefon, adres','Siparişi hazırlamak, teslim etmek, seninle iletişim kurmak'],['Sipariş içeriği, isim ve yazılar, gönderdiğin dosya ve fotoğraflar','Ürünü üretmek'],['Ödeme ve fatura bilgileri','Ödemeyi eşleştirmek, belge düzenlemek']])}<h3>Hukuki sebep</h3><p>Sözleşmenin kurulması ve ifası, hukuki yükümlülüğün yerine getirilmesi ve bir hakkın tesisi veya korunması (madde 5/2-c, ç, e). Bu işlemler için ayrıca açık rıza istenmez. Fotoğrafta başka biri varsa onu bilgilendirip göndermen gerekir.</p><h3>Nasıl toplanır, kime aktarılır</h3><p>Veriler sipariş mesajıyla, WhatsApp, e-posta ve telefonla elektronik ortamda toplanır. Sipariş formuna yazdıkların bu sitede saklanmaz; mesajı gönderdiğinde bize ulaşır. Yüklediğin fotoğraf yalnızca kendi cihazında işlenir; siparişte onu WhatsApp’tan sen gönderirsin. Teslimat için kargo firmasına, yasal zorunlulukta yetkili kurumlara ve mali müşavire aktarılır. WhatsApp’ın sunucuları yurt dışındadır; kullanmak istemezsen siparişini telefonla ya da e-postayla verebilirsin.</p><h3>Saklama</h3><p>Sipariş kayıtları en az üç yıl, fatura ve defter kayıtları vergi mevzuatındaki süre boyunca saklanır, sonra silinir.</p><h3>Hakların</h3><p>Kanunun 11. maddesine göre verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını ve aktarıldığı kişileri öğrenme, düzeltme, silme veya yok etme isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnızca otomatik analizle aleyhine çıkan sonuca itiraz etme ve zararının giderilmesini isteme hakkın var. Başvurunu ${esc(AYAR.eposta)} adresine gönderebilirsin; en geç 30 gün içinde yanıtlanır.</p>`;
+$('kvkk').innerHTML=`<h2>KVKK aydınlatma metni</h2><p>6698 sayılı Kişisel Verilerin Korunması Kanunu madde 10 uyarınca, veri sorumlusu ${SB[0][1]} tarafından hazırlanmıştır.</p><h3>Hangi veriler, ne için</h3>${tb([['Ad soyad, telefon, adres','Siparişi hazırlamak, teslim etmek, seninle iletişim kurmak'],['Sipariş içeriği, isim ve yazılar, gönderdiğin dosya ve fotoğraflar','Ürünü üretmek'],['Ödeme ve fatura bilgileri','Ödemeyi eşleştirmek, belge düzenlemek']])}<h3>Hukuki sebep</h3><p>Sözleşmenin kurulması ve ifası, hukuki yükümlülüğün yerine getirilmesi ve bir hakkın tesisi veya korunması (madde 5/2-c, ç, e). Bu işlemler için ayrıca açık rıza istenmez. Fotoğrafta başka biri varsa onu bilgilendirip göndermen gerekir.</p><h3>Nasıl toplanır, kime aktarılır</h3><p>Veriler sipariş mesajıyla, WhatsApp, e-posta ve telefonla elektronik ortamda toplanır. Sipariş formuna yazdıkların bu sitede saklanmaz; mesajı gönderdiğinde bize ulaşır. Yüklediğin fotoğraf yalnızca kendi cihazında işlenir; siparişte onu WhatsApp’tan sen gönderirsin. Teslimat için kargo firmasına, yasal zorunlulukta yetkili kurumlara ve mali müşavire aktarılır. WhatsApp’ın sunucuları yurt dışındadır; kullanmak istemezsen siparişini telefonla ya da e-postayla verebilirsin.</p><h3>Saklama</h3><p>Sipariş kayıtları en az üç yıl, fatura ve defter kayıtları vergi mevzuatındaki süre boyunca saklanır, sonra silinir.</p><h3>Hakların</h3><p>Kanunun 11. maddesine göre verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını ve aktarıldığı kişileri öğrenme, düzeltme, silme veya yok etme isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnızca otomatik analizle aleyhine çıkan sonuca itiraz etme ve zararının giderilmesini isteme hakkın var. Başvurunu ${eks(AYAR.eposta,'e-posta')} adresine gönderebilirsin; en geç 30 gün içinde yanıtlanır.</p>`;
 $('cerez').innerHTML='<h2>Çerezler</h2><p>Bu sayfa reklam ya da takip çerezi kullanmaz. Sepetin ve içindeki küçük ürün önizlemeleri, kaybolmaması için yalnızca kendi tarayıcında (yerel depolama) tutulur; sepeti boşaltınca silinir. Yazı tipleri Google Fonts’tan, 3D görüntüleme kodu cdnjs’ten yüklenir; bu sırada IP adresin bu sağlayıcılara iletilir.</p>';
 $('urunguvenligi').innerHTML='<h2>Ürün güvenliği</h2><p>Figür, biblo ve anahtarlıklar dekoratif üründür, oyuncak değildir ve 14 yaş ve üzeri içindir. Küçük parça içerir, boğulma tehlikesi vardır. Gıdayla temasa uygun değildir. PLA ürünleri sıcak araçta ve güneşte bırakma.</p><p>Telifli çizgi film, oyun karakteri ve markalı logolar, hak sahibinin izni olmadan basılmaz.</p>';
 $('sgeri').onclick=()=>{$('sson').hidden=true;ciz();scrollTo(0,0)};$('syeni').onclick=()=>{CART=[];$('sson').hidden=true;kaydet()};
